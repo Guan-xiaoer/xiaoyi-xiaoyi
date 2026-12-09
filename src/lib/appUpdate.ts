@@ -19,14 +19,10 @@ export const APP_VERSION: string =
   typeof __APP_VERSION__ === 'string' && __APP_VERSION__.length > 0 ? __APP_VERSION__ : '0.0.0';
 
 /**
- * 线上版本描述文件的地址。
- * 发版流程：把 public/version.json 上传到站点根目录（或任意可访问路径），
- * 然后把这里的域名换成真实域名即可。详见 README 里的部署说明。
+ * 线上版本描述文件的地址（GitHub Raw 上的 version.json）。
+ * public/version.json 提交到 main 分支后，这个 Raw 链接实时生效。
  */
-export const UPDATE_CHECK_URL = 'https://你的域名.com/version.json';
-
-/** 这个占位符还留在代码里时不去请求，避免每次启动都抛一个无意义的网络错误 */
-const PLACEHOLDER_HOST = '你的域名.com';
+export const UPDATE_CHECK_URL = 'https://raw.githubusercontent.com/Guan-xiaoer/xiaoyi-xiaoyi/main/version.json';
 
 /** 每日节流：同一天只在启动时自动检查一次 */
 const CHECK_STAMP_KEY = 'medpet:update-checked-date';
@@ -129,9 +125,9 @@ function resolveCheckUrl(): string {
   return UPDATE_CHECK_URL;
 }
 
-/** 占位域名 / 非 http(s) 时视为「未配置」，直接跳过，不发请求 */
+/** 非 http(s) 地址视为「未配置」，直接跳过，不发请求 */
 function isConfigured(url: string): boolean {
-  return /^https?:\/\//i.test(url) && !url.includes(PLACEHOLDER_HOST);
+  return /^https?:\/\//i.test(url);
 }
 
 function withCacheBust(url: string): string {
@@ -207,7 +203,7 @@ export async function runUpdateCheck(options: { manual?: boolean } = {}): Promis
   const url = resolveCheckUrl();
   if (!isConfigured(url)) {
     if (manual) {
-      setState({ notice: { kind: 'error', text: '检查地址还没配置，请先把 UPDATE_CHECK_URL 换成真实域名' } });
+      setState({ notice: { kind: 'error', text: '检查地址还没配置（UPDATE_CHECK_URL 不是合法的 http(s) 地址）' } });
     }
     return;
   }
@@ -250,7 +246,7 @@ export async function runUpdateCheck(options: { manual?: boolean } = {}): Promis
 export function startAutoUpdateCheck(): void {
   if (!Capacitor.isNativePlatform()) return;
   if (!isConfigured(resolveCheckUrl())) {
-    console.info('[update] UPDATE_CHECK_URL 仍是占位地址，已跳过自动检查');
+    console.info('[update] UPDATE_CHECK_URL 未配置，已跳过自动检查');
     return;
   }
   if (hasCheckedToday()) return;

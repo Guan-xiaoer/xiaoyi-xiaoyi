@@ -1,5 +1,5 @@
 {
-  "version": "1.0.1",
-  "updateUrl": "https://你的域名.com/download/最新的小医小医.apk",
-  "releaseNotes": "1. 优化了刷题界面\n2. 修复了今日复习的Bug"
+  "version": "1.7.1",
+  "updateUrl": "https://github.com/Guan-xiaoer/xiaoyi-xiaoyi/releases/download/v1.7.0/medpet-v1.7.0-debug.apk",
+  "releaseNotes": "1. 修复了检查更新报错的问题\n2. 测试自动更新功能"
 }
