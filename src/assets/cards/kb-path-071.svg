@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" role="img" aria-label="肾小球肾炎图解">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbfdff"/>
+      <stop offset="1" stop-color="#f1f8fd"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.3" fill="#a9c2d8" opacity=".42"/>
+    </pattern>
+    <linearGradient id="organ" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#f4b3a3" stop-opacity=".2"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="340" fill="url(#bg)"/>
+  <circle cx="340" cy="53" r="88" fill="rgba(226,177,76,0.12)"/>
+  <circle cx="54" cy="300" r="98" fill="#d8eee9" opacity=".55"/>
+  <rect width="400" height="340" fill="url(#dots)" opacity=".85"/>
+  <rect x="14" y="14" width="372" height="312" rx="23" fill="#ffffff" stroke="#d8e5f1" stroke-width="1.4"/>
+  <rect x="25" y="25" width="350" height="290" rx="17" fill="#fbfdff" stroke="rgba(226,177,76,0.22)" stroke-width="1"/>
+  <rect x="25" y="25" width="350" height="290" rx="17" fill="url(#organ)"/>
+
+  <g opacity=".55">
+    <path d="M36 77 C72 54 96 74 122 56" fill="none" stroke="rgba(226,177,76,0.55)" stroke-width="2"/>
+    <circle cx="363" cy="92" r="5" fill="#d9ac4d" opacity=".7"/>
+    <circle cx="357" cy="277" r="4" fill="#3f9f96" opacity=".55"/>
+  </g>
+
+  <text x="38" y="50" font-size="11" font-weight="600" fill="#5d7890" letter-spacing="1.4">病理学</text>
+  <text x="362" y="50" font-size="10" fill="#5d7890" text-anchor="end">第十三章</text>
+  <text x="362" y="292" font-size="10" fill="#5d7890" text-anchor="end">NO.171</text>
+
+  
+    <g>
+      <path d="M250 102 C210 94 162 122 148 168 C132 218 168 264 214 276 C242 270 246 240 234 214 C220 188 226 156 250 142 C272 130 286 122 282 108Z" fill="#e8b4aa" stroke="#5d7890" stroke-width="2"/>
+      <path d="M200 122 C172 152 174 202 202 226 C218 208 216 160 200 122Z" fill="#fbf1d4" opacity=".55"/>
+      <g transform="translate(292 118)">
+          <circle r="44" fill="#ffffff" stroke="#4d83bf" stroke-width="2"/>
+          <circle r="35" fill="#fbf1d4" stroke="#d9ac4d" stroke-width="1.3"/>
+          <path d="M30 0 C12.540720768248978 12.912409636191411 8.360480512165985 -8.608273090794274 0 0" fill="none" stroke="#7e67ad" stroke-width="2.2"/><path d="M27.716385975338603 11.480502970952694 C6.644750001042661 16.728637046204437 11.018320320270826 -4.753589940235381 0 0" fill="none" stroke="#d95353" stroke-width="2.2"/><path d="M21.213203435596427 21.213203435596423 C-0.26282371901364515 17.998081111405288 11.998720740936859 -0.1752158126757642 0 0" fill="none" stroke="#d95353" stroke-width="2.2"/><path d="M11.480502970952696 27.716385975338603 C-7.1303849103530705 16.52748048040624 11.152424697469625 4.42983333402844 0 0" fill="none" stroke="#7e67ad" stroke-width="2.2"/><path d="M1.83697019872103e-15 30 C-12.912409636191406 12.540720768248981 8.608273090794274 8.360480512165985 0 0" fill="none" stroke="#d95353" stroke-width="2.2"/><path d="M-11.480502970952692 27.716385975338603 C-16.72863704620444 6.644750001042658 4.753589940235381 11.018320320270826 0 0" fill="none" stroke="#d95353" stroke-width="2.2"/><path d="M-21.213203435596423 21.213203435596427 C-17.998081111405288 -0.26282371901364004 0.17521581267576491 11.998720740936859 0 0" fill="none" stroke="#7e67ad" stroke-width="2.2"/><path d="M-27.716385975338603 11.480502970952697 C-16.52748048040624 -7.130384910353072 -4.429833334028439 11.152424697469625 0 0" fill="none" stroke="#d95353" stroke-width="2.2"/><path d="M-30 3.67394039744206e-15 C-12.540720768248981 -12.912409636191406 -8.360480512165985 8.608273090794274 0 0" fill="none" stroke="#d95353" stroke-width="2.2"/><path d="M-27.716385975338607 -11.48050297095269 C-6.644750001042659 -16.728637046204437 -11.018320320270824 4.7535899402353845 0 0" fill="none" stroke="#7e67ad" stroke-width="2.2"/><path d="M-21.21320343559643 -21.213203435596423 C0.262823719013639 -17.998081111405288 -11.998720740936859 0.175215812675763 0 0" fill="none" stroke="#d95353" stroke-width="2.2"/><path d="M-11.48050297095271 -27.716385975338596 C7.130384910353056 -16.527480480406243 -11.152424697469627 -4.4298333340284355 0 0" fill="none" stroke="#d95353" stroke-width="2.2"/><path d="M-5.510910596163089e-15 -30 C12.912409636191404 -12.540720768248983 -8.608273090794274 -8.360480512165985 0 0" fill="none" stroke="#7e67ad" stroke-width="2.2"/><path d="M11.480502970952701 -27.7163859753386 C16.728637046204437 -6.6447500010426594 -4.753589940235376 -11.018320320270828 0 0" fill="none" stroke="#d95353" stroke-width="2.2"/><path d="M21.21320343559642 -21.21320343559643 C17.998081111405288 0.2628237190136379 -0.17521581267576372 -11.998720740936859 0 0" fill="none" stroke="#d95353" stroke-width="2.2"/><path d="M27.716385975338596 -11.480502970952712 C16.527480480406243 7.130384910353055 4.4298333340284355 -11.152424697469629 0 0" fill="none" stroke="#7e67ad" stroke-width="2.2"/>
+          <circle r="7" fill="#d95353" opacity=".55"/>
+          <path d="M-44 0 L-54 -12 M-54 12 L-44 0" stroke="#3f9f96" stroke-width="3" fill="none"/>
+          <path d="M44 0 L56 10 M56 -10 L44 0" stroke="#4d83bf" stroke-width="3" fill="none"/>
+          <text y="58" font-size="10" fill="#5d7890" text-anchor="middle">肾小球</text>
+        </g>
+    </g>
+  
+  <g>
+    <rect x="34" y="298" width="332" height="28" rx="14" fill="#ffffff" stroke="#d8e5f1" stroke-width="1.2"/>
+    <circle cx="55" cy="312" r="4" fill="#3f9f96"/>
+    <text x="68" y="317" font-size="16" font-weight="600" fill="#15344f">肾小球硬化</text>
+    <circle cx="209" cy="312" r="2.6" fill="#a9c2d8"/>
+    <text x="222" y="317" font-size="16" font-weight="600" fill="#5d7890">双轨征</text>
+  </g>
+</svg>

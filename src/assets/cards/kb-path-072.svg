@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" role="img" aria-label="肾细胞癌图解">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbfdff"/>
+      <stop offset="1" stop-color="#f1f8fd"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.3" fill="#a9c2d8" opacity=".42"/>
+    </pattern>
+    <linearGradient id="organ" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#f4b3a3" stop-opacity=".2"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="340" fill="url(#bg)"/>
+  <circle cx="340" cy="53" r="88" fill="rgba(138,123,240,0.12)"/>
+  <circle cx="54" cy="300" r="98" fill="#d8eee9" opacity=".55"/>
+  <rect width="400" height="340" fill="url(#dots)" opacity=".85"/>
+  <rect x="14" y="14" width="372" height="312" rx="23" fill="#ffffff" stroke="#d8e5f1" stroke-width="1.4"/>
+  <rect x="25" y="25" width="350" height="290" rx="17" fill="#fbfdff" stroke="rgba(138,123,240,0.22)" stroke-width="1"/>
+  <rect x="25" y="25" width="350" height="290" rx="17" fill="url(#organ)"/>
+
+  <g opacity=".55">
+    <path d="M36 77 C72 54 96 74 122 56" fill="none" stroke="rgba(138,123,240,0.55)" stroke-width="2"/>
+    <circle cx="363" cy="92" r="5" fill="#d9ac4d" opacity=".7"/>
+    <circle cx="357" cy="277" r="4" fill="#3f9f96" opacity=".55"/>
+  </g>
+
+  <text x="38" y="50" font-size="11" font-weight="600" fill="#5d7890" letter-spacing="1.4">病理学</text>
+  <text x="362" y="50" font-size="10" fill="#5d7890" text-anchor="end">第十三章</text>
+  <text x="362" y="292" font-size="10" fill="#5d7890" text-anchor="end">NO.172</text>
+
+  
+    <g>
+      <path d="M250 102 C210 94 162 122 148 168 C132 218 168 264 214 276 C242 270 246 240 234 214 C220 188 226 156 250 142 C272 130 286 122 282 108Z" fill="#e8b4aa" stroke="#5d7890" stroke-width="2"/>
+      <path d="M200 122 C172 152 174 202 202 226 C218 208 216 160 200 122Z" fill="#fbf1d4" opacity=".55"/>
+      <circle cx="215.79866106133903" cy="196.2720495254043" r="6.518479997292161" fill="#d9ac4d" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="215.79866106133903" cy="196.2720495254043" r="2.4770223989710214" fill="#7e67ad" opacity=".55"/><circle cx="233.04652374397597" cy="206.6535771328338" r="8.661402900703251" fill="#ee8c76" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="233.04652374397597" cy="206.6535771328338" r="3.2913331022672354" fill="#7e67ad" opacity=".55"/><circle cx="249.8933517600231" cy="200.41277031921862" r="7.774924862198532" fill="#7e67ad" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="249.8933517600231" cy="200.41277031921862" r="2.954471447635442" fill="#7e67ad" opacity=".55"/><circle cx="217.78453154341926" cy="197.2427535578528" r="8.833602329716086" fill="#d9ac4d" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="217.78453154341926" cy="197.2427535578528" r="3.3567688852921127" fill="#7e67ad" opacity=".55"/><circle cx="228.3482291384591" cy="181.70929922068618" r="6.157059479504824" fill="#ee8c76" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="228.3482291384591" cy="181.70929922068618" r="2.339682602211833" fill="#7e67ad" opacity=".55"/><circle cx="252.63066602729265" cy="177.49357320082188" r="8.650248664431274" fill="#7e67ad" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="252.63066602729265" cy="177.49357320082188" r="3.287094492483884" fill="#7e67ad" opacity=".55"/><circle cx="256.64027105610387" cy="171.26493347132921" r="7.024305362254381" fill="#d9ac4d" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="256.64027105610387" cy="171.26493347132921" r="2.669236037656665" fill="#7e67ad" opacity=".55"/><circle cx="226.289842978959" cy="173.42685703290363" r="9.139816192910075" fill="#ee8c76" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="226.289842978959" cy="173.42685703290363" r="3.4731301533058287" fill="#7e67ad" opacity=".55"/><circle cx="239.94673286883184" cy="200.2950183452837" r="9.15372614376247" fill="#7e67ad" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="239.94673286883184" cy="200.2950183452837" r="3.4784159346297385" fill="#7e67ad" opacity=".55"/><circle cx="257.13949798278975" cy="174.08955425714439" r="8.313031418249011" fill="#d9ac4d" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="257.13949798278975" cy="174.08955425714439" r="3.1589519389346243" fill="#7e67ad" opacity=".55"/><circle cx="213.40162609992143" cy="193.07137303473456" r="7.081456512212753" fill="#ee8c76" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="213.40162609992143" cy="193.07137303473456" r="2.690953474640846" fill="#7e67ad" opacity=".55"/><circle cx="220.65692510904714" cy="165.91723086293877" r="9.055363082326949" fill="#7e67ad" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="220.65692510904714" cy="165.91723086293877" r="3.4410379712842407" fill="#7e67ad" opacity=".55"/><circle cx="223.77353767301378" cy="163.07074286518863" r="7.351218869909644" fill="#d9ac4d" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="223.77353767301378" cy="163.07074286518863" r="2.7934631705656647" fill="#7e67ad" opacity=".55"/><circle cx="249.59311085520324" cy="183.6592642478251" r="9.407014029100537" fill="#ee8c76" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="249.59311085520324" cy="183.6592642478251" r="3.5746653310582044" fill="#7e67ad" opacity=".55"/><circle cx="248.8235632150502" cy="170.8224545555664" r="6.505730380304158" fill="#7e67ad" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="248.8235632150502" cy="170.8224545555664" r="2.47217754451558" fill="#7e67ad" opacity=".55"/><circle cx="243.27867601251762" cy="164.7031846989718" r="7.680901415646076" fill="#d9ac4d" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="243.27867601251762" cy="164.7031846989718" r="2.918742537945509" fill="#7e67ad" opacity=".55"/>
+    </g>
+  
+  <g>
+    <rect x="34" y="298" width="332" height="28" rx="14" fill="#ffffff" stroke="#d8e5f1" stroke-width="1.2"/>
+    <circle cx="55" cy="312" r="4" fill="#3f9f96"/>
+    <text x="68" y="317" font-size="16" font-weight="600" fill="#15344f">肾静脉播散</text>
+    <circle cx="209" cy="312" r="2.6" fill="#a9c2d8"/>
+    <text x="222" y="317" font-size="16" font-weight="600" fill="#5d7890">副肿瘤</text>
+  </g>
+</svg>

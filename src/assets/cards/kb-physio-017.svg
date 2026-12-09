@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" role="img" aria-label="低钾血症图解">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbfdff"/>
+      <stop offset="1" stop-color="#f1f8fd"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.3" fill="#a9c2d8" opacity=".42"/>
+    </pattern>
+    <linearGradient id="organ" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#f4b3a3" stop-opacity=".2"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="340" fill="url(#bg)"/>
+  <circle cx="340" cy="53" r="88" fill="rgba(57,184,166,0.12)"/>
+  <circle cx="54" cy="300" r="98" fill="#d8eee9" opacity=".55"/>
+  <rect width="400" height="340" fill="url(#dots)" opacity=".85"/>
+  <rect x="14" y="14" width="372" height="312" rx="23" fill="#ffffff" stroke="#d8e5f1" stroke-width="1.4"/>
+  <rect x="25" y="25" width="350" height="290" rx="17" fill="#fbfdff" stroke="rgba(57,184,166,0.22)" stroke-width="1"/>
+  <rect x="25" y="25" width="350" height="290" rx="17" fill="url(#organ)"/>
+
+  <g opacity=".55">
+    <path d="M36 77 C72 54 96 74 122 56" fill="none" stroke="rgba(57,184,166,0.55)" stroke-width="2"/>
+    <circle cx="363" cy="92" r="5" fill="#d9ac4d" opacity=".7"/>
+    <circle cx="357" cy="277" r="4" fill="#3f9f96" opacity=".55"/>
+  </g>
+
+  <text x="38" y="50" font-size="11" font-weight="600" fill="#5d7890" letter-spacing="1.4">病理生理学</text>
+  <text x="362" y="50" font-size="10" fill="#5d7890" text-anchor="end"></text>
+  <text x="362" y="292" font-size="10" fill="#5d7890" text-anchor="end">NO.017</text>
+
+  
+    <g>
+      <ellipse cx="190" cy="184" rx="72" ry="54" fill="#fae1dc" stroke="#5d7890" stroke-width="2"/>
+      <ellipse cx="190" cy="184" rx="42" ry="28" fill="#f6c9c6" opacity=".55"/>
+      <circle cx="150" cy="164" r="4" fill="#3f9f96" opacity=".7"/><circle cx="172" cy="164" r="4" fill="#3f9f96" opacity=".7"/><circle cx="194" cy="164" r="4" fill="#3f9f96" opacity=".7"/><circle cx="216" cy="164" r="4" fill="#3f9f96" opacity=".7"/><circle cx="150" cy="188" r="4" fill="#3f9f96" opacity=".7"/><circle cx="172" cy="188" r="4" fill="#3f9f96" opacity=".7"/><circle cx="194" cy="188" r="4" fill="#3f9f96" opacity=".7"/>
+      <path d="M282 132 L282 240 M282 160 L310 160 L310 180 L334 180 L334 200 L310 200 L310 224 L282 224" fill="none" stroke="#5d7890" stroke-width="2"/>
+      <text x="190" y="268" font-size="15" font-weight="700" fill="#3f9f96" text-anchor="middle">K⁺ ↓</text>
+      <path d="M238 252 C252 246 266 256 274 264" fill="none" stroke="#3f9f96" stroke-width="2"/>
+    </g>
+  
+  <g>
+    <rect x="34" y="298" width="332" height="28" rx="14" fill="#ffffff" stroke="#d8e5f1" stroke-width="1.2"/>
+    <circle cx="55" cy="312" r="4" fill="#3f9f96"/>
+    <text x="68" y="317" font-size="16" font-weight="600" fill="#15344f">血钾&lt;3.5</text>
+    <circle cx="209" cy="312" r="2.6" fill="#a9c2d8"/>
+    <text x="222" y="317" font-size="16" font-weight="600" fill="#5d7890">肌无力</text>
+  </g>
+</svg>

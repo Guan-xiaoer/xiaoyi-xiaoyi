@@ -1,0 +1,1179 @@
+/* ============================================================
+ * Home 主页样式
+ * 顺序：诊室立绘 → 职称星级 → 经验条 → 雷达图
+ *       → 数据看板 → 快捷入口 → 精选卡片 → 小入口
+ * ============================================================ */
+
+.page {
+  padding: 0 16px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.state {
+  padding: 48px 16px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- 1. 诊室 ---------- */
+
+.hero {
+  position: relative;
+  margin-top: 14px;
+  padding: 18px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: var(--radius-lg);
+  border: 1px solid #d9e6f6;
+  background:
+    radial-gradient(circle at 12% 0%, rgba(255, 255, 255, 0.9) 0%, transparent 42%),
+    linear-gradient(180deg, #f1f7ff 0%, #e5effb 100%);
+  box-shadow: var(--shadow-soft);
+}
+
+/* 相框 / 诊室窗 */
+.frame {
+  position: relative;
+  width: 214px;
+  height: 330px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  overflow: hidden;
+  border: 6px solid #ffffff;
+  border-radius: 18px;
+  background: radial-gradient(circle at 50% 14%, #ffffff 0%, #eef6ff 46%, #dbeafa 100%);
+  box-shadow:
+    inset 0 0 0 1px #d7e5f5,
+    0 10px 24px rgba(74, 144, 217, 0.16);
+}
+
+/* 顶部柔光灯 */
+.frame::before {
+  content: '';
+  position: absolute;
+  top: -26px;
+  left: 50%;
+  width: 150px;
+  height: 96px;
+  transform: translateX(-50%);
+  background: radial-gradient(ellipse at center, rgba(255, 255, 255, 0.95), transparent 70%);
+  pointer-events: none;
+}
+
+/* 地面 */
+.frame::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 26px;
+  background: linear-gradient(180deg, #e6f0fb 0%, #d2e3f5 100%);
+  border-top: 1px solid #cfe0f2;
+}
+
+.frameLabel {
+  position: absolute;
+  top: 8px;
+  left: 10px;
+  z-index: 2;
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  color: #90aac5;
+}
+
+/* 立绘舞台 */
+.petStage {
+  position: relative;
+  z-index: 1;
+  width: 184px;
+  height: 300px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+/* 立绘舞台：与图片保持同一比例（640 × 1115 ≈ 0.574） */
+.petStack {
+  position: relative;
+  width: 168px;
+  height: 292px;
+  margin-bottom: 2px;
+}
+
+.petFigure {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-origin: 50% 100%;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* 真实插画立绘：透明底、object-fit: contain，不变形 */
+.petImage {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: bottom center;
+  filter: drop-shadow(0 8px 12px rgba(43, 52, 64, 0.15));
+  pointer-events: none;
+  -webkit-user-drag: none;
+}
+
+/* 图片缺失时的圆形「医」字占位 */
+.petFallback {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+}
+
+.petFallback span {
+  display: grid;
+  place-items: center;
+  width: 96px;
+  height: 96px;
+  border: 2px solid #cfe2f5;
+  border-radius: 50%;
+  background: linear-gradient(150deg, #ffffff, #e8f3ff);
+  box-shadow: 0 8px 18px rgba(63, 111, 158, 0.14);
+  color: #4a90d9;
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+/* 图片模式的接地阴影 */
+.petShadow {
+  position: absolute;
+  bottom: 2px;
+  left: 50%;
+  z-index: 1;
+  width: 102px;
+  height: 15px;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  background: radial-gradient(ellipse at center, rgba(43, 52, 64, 0.22), transparent 72%);
+  pointer-events: none;
+}
+
+/* ---------- 装备图层（百分比挂载点见 PetGearOverlay.module.css） ---------- */
+
+/* ---------- CSS 占位小人（Q 版） ---------- */
+
+/* 头大身子小：头 84×78，身 100×84，整体像一只搪胶盲盒 */
+.doll {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  transform-origin: 50% 100%;
+  animation: dollFloat 3.8s ease-in-out infinite;
+}
+
+@keyframes dollFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .doll {
+    animation: none;
+  }
+}
+
+/* 脸：暖肤色 + 内侧柔光，边缘带一点点高光 */
+.dollHead {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 84px;
+  height: 78px;
+  transform: translateX(-50%);
+  border-radius: 48% 48% 46% 46%;
+  background:
+    radial-gradient(circle at 32% 24%, #fff6ee 0%, transparent 46%),
+    radial-gradient(circle at 68% 78%, #ffd8c4 0%, transparent 52%),
+    #ffe3ce;
+  box-shadow:
+    inset -4px -6px 10px rgba(214, 150, 120, 0.16),
+    0 3px 8px rgba(43, 52, 64, 0.06);
+}
+
+/* 耳朵 */
+.dollEarLeft,
+.dollEarRight {
+  position: absolute;
+  top: 34px;
+  width: 12px;
+  height: 15px;
+  border-radius: 50%;
+  background: #ffdcc6;
+}
+
+.dollEarLeft {
+  left: -5px;
+}
+
+.dollEarRight {
+  right: -5px;
+}
+
+/* 头发：齐刘海 + 两侧发梢 */
+.dollHair {
+  position: absolute;
+  top: -7px;
+  left: -3px;
+  width: 90px;
+  height: 36px;
+  border-radius: 46px 46px 16px 16px;
+  background: linear-gradient(160deg, #5a6b82 0%, #3c4959 100%);
+  box-shadow: inset 0 -4px 8px rgba(20, 30, 44, 0.25);
+}
+
+.dollHair::before,
+.dollHair::after {
+  content: '';
+  position: absolute;
+  top: 18px;
+  width: 16px;
+  height: 30px;
+  border-radius: 12px 12px 10px 10px;
+  background: linear-gradient(180deg, #4b5a6e 0%, #3c4959 100%);
+}
+
+.dollHair::before {
+  left: -4px;
+  transform: rotate(-4deg);
+}
+
+.dollHair::after {
+  right: -4px;
+  transform: rotate(4deg);
+}
+
+/* 高光眼睛：深色瞳 + 左上白色反光点 */
+.dollEyeLeft,
+.dollEyeRight {
+  position: absolute;
+  top: 36px;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 34% 30%, #6d7f96 0%, #2f3d50 62%, #232e3d 100%);
+  box-shadow: 0 1px 2px rgba(35, 46, 61, 0.2);
+}
+
+.dollEyeLeft::after,
+.dollEyeRight::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 3px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #ffffff;
+  opacity: 0.92;
+}
+
+.dollEyeLeft {
+  left: 16px;
+}
+
+.dollEyeRight {
+  right: 16px;
+}
+
+/* 粉色腮红：模糊一点更像玩偶上色 */
+.dollBlushLeft,
+.dollBlushRight {
+  position: absolute;
+  top: 52px;
+  width: 15px;
+  height: 9px;
+  border-radius: 50%;
+  background: rgba(244, 138, 140, 0.42);
+  filter: blur(1.4px);
+}
+
+.dollBlushLeft {
+  left: 8px;
+}
+
+.dollBlushRight {
+  right: 8px;
+}
+
+/* 小微笑 */
+.dollMouth {
+  position: absolute;
+  top: 55px;
+  left: 50%;
+  width: 12px;
+  height: 6px;
+  transform: translateX(-50%);
+  border-bottom: 2px solid #dd8d80;
+  border-radius: 0 0 12px 12px;
+}
+
+/* 白大褂 */
+.dollBody {
+  position: absolute;
+  top: 72px;
+  left: 50%;
+  width: 100px;
+  height: 84px;
+  transform: translateX(-50%);
+  border-radius: 26px 26px 14px 14px;
+  background:
+    radial-gradient(circle at 30% 12%, #ffffff 0%, transparent 58%),
+    linear-gradient(180deg, #ffffff 0%, #f5faff 100%);
+  border: 1px solid #dfe9f4;
+  box-shadow:
+    inset 0 -8px 14px rgba(74, 144, 217, 0.06),
+    0 4px 10px rgba(43, 52, 64, 0.05);
+}
+
+/* V 领 */
+.dollCollar {
+  position: absolute;
+  top: -1px;
+  left: 50%;
+  width: 0;
+  height: 0;
+  transform: translateX(-50%);
+  border-left: 19px solid transparent;
+  border-right: 19px solid transparent;
+  border-top: 24px solid #e7f0fb;
+}
+
+/* 门襟 */
+.dollSeam {
+  position: absolute;
+  top: 48px;
+  left: 50%;
+  width: 1px;
+  height: 34px;
+  background: #e6eef8;
+}
+
+/* 口袋 */
+.dollPocket {
+  position: absolute;
+  top: 46px;
+  left: 12px;
+  width: 22px;
+  height: 16px;
+  border-radius: 4px;
+  border: 1px solid #e2ebf6;
+  background: #fbfdff;
+}
+
+/* 胸前「医」标（小，别在右侧口袋上方，给胸牌留出左胸位置） */
+.dollBadge {
+  position: absolute;
+  top: 18px;
+  left: 12px;
+  width: 20px;
+  height: 20px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 1px solid #cfe0f2;
+  background: #ffffff;
+  color: var(--color-primary);
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1;
+  box-shadow: 0 1px 3px rgba(74, 144, 217, 0.16);
+}
+
+/* 手臂：短而圆，像玩偶的软胶手 */
+.dollArmLeft,
+.dollArmRight {
+  position: absolute;
+  top: 78px;
+  width: 17px;
+  height: 56px;
+  border-radius: 9px;
+  background: #ffffff;
+  border: 1px solid #e4edf7;
+}
+
+.dollArmLeft {
+  left: 3px;
+  transform: rotate(6deg);
+}
+
+.dollArmRight {
+  right: 3px;
+  transform: rotate(-6deg);
+}
+
+/* 手掌 */
+.dollHandLeft,
+.dollHandRight {
+  position: absolute;
+  top: 126px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #ffe3ce;
+  box-shadow: inset -2px -2px 4px rgba(214, 150, 120, 0.18);
+}
+
+.dollHandLeft {
+  left: 5px;
+}
+
+.dollHandRight {
+  right: 5px;
+}
+
+/* 小脚 */
+.dollFootLeft,
+.dollFootRight {
+  position: absolute;
+  bottom: 2px;
+  width: 22px;
+  height: 12px;
+  border-radius: 8px 8px 6px 6px;
+  background: #e8f0fa;
+  border: 1px solid #dbe6f2;
+}
+
+.dollFootLeft {
+  left: 30px;
+}
+
+.dollFootRight {
+  right: 30px;
+}
+
+.dollShadow {
+  position: absolute;
+  bottom: -3px;
+  left: 50%;
+  width: 104px;
+  height: 14px;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  background: radial-gradient(ellipse at center, rgba(43, 52, 64, 0.2), transparent 72%);
+}
+
+/* ---------- 已穿戴清单 ---------- */
+
+.wornRow {
+  width: 100%;
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+}
+
+.wornChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  max-width: 100%;
+  padding: 2px 8px 2px 4px;
+  border-radius: 999px;
+  border: 1px solid #dbe7f5;
+  background: rgba(255, 255, 255, 0.86);
+  font-size: 11px;
+  color: #4a5c70;
+  line-height: 1.6;
+}
+
+.wornIcon {
+  font-size: 11px;
+  line-height: 1;
+}
+
+.wornEmpty {
+  margin-top: 10px;
+  font-size: 11px;
+  color: #93a1b2;
+}
+
+/* ---------- 2. 职称 / 星级 ---------- */
+
+.levelRow {
+  margin-top: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: 0.01em;
+}
+
+.levelNo {
+  padding: 1px 8px;
+  border-radius: 999px;
+  border: 1px solid #cfe0f4;
+  background: #ffffff;
+  color: var(--color-primary);
+  font-size: 11px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.stars {
+  margin-top: 2px;
+  font-size: 18px;
+  line-height: 1.2;
+  letter-spacing: 4px;
+  color: #f0b64a;
+}
+
+/* ---------- 3. 经验条 ---------- */
+
+.expWrap {
+  width: 100%;
+  margin-top: 12px;
+}
+
+.expTrack {
+  height: 10px;
+  overflow: hidden;
+  border-radius: 999px;
+  border: 1px solid #d8e5f4;
+  background: #e4edf9;
+}
+
+.expFill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--color-primary) 0%, #7db7ea 100%);
+  transition: width 0.45s ease;
+}
+
+.expMeta {
+  margin-top: 6px;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 11px;
+  color: var(--color-text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- 4. 装备加成 ---------- */
+
+.gearWrap {
+  position: relative;
+  margin-top: 12px;
+  display: flex;
+  justify-content: center;
+}
+
+.gearChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid #cfe1f5;
+  background: #ffffff;
+  color: var(--color-primary);
+  font-size: 12px;
+  font-weight: 600;
+  transition: background 0.16s ease;
+}
+
+.gearChipActive {
+  background: var(--color-primary-soft);
+}
+
+.gearCaret {
+  font-size: 10px;
+  color: var(--color-text-muted);
+}
+
+/* 全屏透明遮罩：点任意处关闭浮层 */
+.popMask {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background: transparent;
+  cursor: default;
+}
+
+.gearPop {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 50%;
+  z-index: 70;
+  width: min(280px, calc(100vw - 64px));
+  padding: 12px 14px;
+  transform: translateX(-50%);
+  text-align: left;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  background: #ffffff;
+  box-shadow: var(--shadow-float);
+  animation: popIn 0.16s ease;
+}
+
+@keyframes popIn {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -4px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+.gearPopTitle {
+  margin-bottom: 8px;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.gearPopCap {
+  font-size: 10px;
+  font-weight: 500;
+  color: var(--color-text-muted);
+}
+
+.gearRow {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 4px 0;
+  font-size: 12px;
+}
+
+.gearRowEmpty {
+  color: #aab6c4;
+}
+
+.gearRowName {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.gearRowBonus {
+  flex: 0 0 auto;
+  color: var(--color-success);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.gearRowNone {
+  flex: 0 0 auto;
+  color: #b9c3cf;
+}
+
+.gearTotal {
+  margin-top: 8px;
+  padding-top: 8px;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  border-top: 1px dashed var(--color-border);
+  font-size: 11px;
+  color: var(--color-text-muted);
+}
+
+.gearTotalStrong {
+  flex: 0 0 auto;
+  color: var(--color-primary);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.gearNote {
+  margin-top: 6px;
+  font-size: 10px;
+  line-height: 1.5;
+  color: var(--color-text-muted);
+}
+
+/* ---------- 5. 通用区块 ---------- */
+
+.section {
+  margin-top: 4px;
+}
+
+.sectionHead {
+  margin: 0 2px 8px;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.sectionTitle {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.sectionNote {
+  font-size: 11px;
+  color: var(--color-text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.panel {
+  padding: 12px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-soft);
+}
+
+/* ---------- 雷达图面板 ---------- */
+
+.attrPanel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.attrLegend {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.attrItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 6px 4px;
+  border-radius: 10px;
+  background: #f7fafd;
+}
+
+.attrName {
+  font-size: 11px;
+  color: var(--color-text-muted);
+}
+
+.attrValue {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.3;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- 6. 数据看板 ---------- */
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.stat {
+  min-width: 0;
+  padding: 10px 10px 8px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-soft);
+}
+
+.statLabel {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  color: var(--color-text-muted);
+  white-space: nowrap;
+}
+
+.statValue {
+  margin-top: 2px;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.25;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.statUnit {
+  margin-left: 2px;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--color-text-muted);
+}
+
+.statSub {
+  font-size: 10px;
+  color: #93a1b2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- 7. 快捷入口 ---------- */
+
+.actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.action {
+  position: relative;
+  min-height: 64px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 2px;
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+.action:active {
+  transform: scale(0.98);
+}
+
+@media (pointer: fine) {
+  .action:hover {
+    transform: translateY(-1px);
+  }
+}
+
+.actionPrimary {
+  color: #ffffff;
+  background: linear-gradient(135deg, #4a90d9 0%, #6fa9e2 100%);
+  box-shadow: 0 6px 16px rgba(74, 144, 217, 0.28);
+}
+
+.actionReview {
+  border-color: var(--color-border);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-soft);
+}
+
+.actionDisabled {
+  opacity: 0.55;
+  cursor: default;
+  box-shadow: none;
+}
+
+.actionDisabled:active {
+  transform: none;
+}
+
+.actionTop {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.actionSub {
+  font-size: 11px;
+  opacity: 0.75;
+}
+
+.actionIcon {
+  font-size: 16px;
+  line-height: 1;
+}
+
+.badge {
+  position: absolute;
+  top: -7px;
+  right: -6px;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  display: grid;
+  place-items: center;
+  border-radius: 999px;
+  background: var(--color-error);
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1;
+  box-shadow: 0 2px 6px rgba(229, 72, 77, 0.35);
+}
+
+/* ---------- 8. 精选卡片 ---------- */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 12px;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.16s ease;
+}
+
+.card:active {
+  transform: scale(0.98);
+}
+
+@media (pointer: fine) {
+  .card:hover {
+    transform: translateY(-2px);
+  }
+}
+
+.cardArt {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  display: grid;
+  place-items: center;
+  background-color: #dfe9f5;
+  background-size: cover;
+}
+
+.cardGlyph {
+  font-size: 26px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.96);
+  text-shadow: 0 2px 8px rgba(20, 34, 48, 0.28);
+}
+
+.rarity {
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.92);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  line-height: 1.5;
+}
+
+.cardName {
+  min-height: 32px;
+  padding: 6px 7px 0;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.35;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.cardMeta {
+  padding: 2px 7px 7px;
+  font-size: 10px;
+  color: var(--color-text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.emptyCards {
+  padding: 22px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  border-radius: var(--radius-md);
+  border: 1px dashed #d3deeb;
+  background: #fbfdff;
+  color: var(--color-text-muted);
+  font-size: 13px;
+}
+
+.emptyIcon {
+  font-size: 22px;
+  line-height: 1.4;
+}
+
+.emptyHint {
+  font-size: 11px;
+  color: #a6b2c0;
+}
+
+/* ---------- 9. 底部小入口 ---------- */
+
+.miniRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.mini {
+  min-height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border-radius: 10px;
+  border: 1px solid var(--color-border);
+  background: #ffffff;
+  font-size: 13px;
+  color: var(--color-text-muted);
+  transition: background 0.16s ease;
+}
+
+@media (pointer: fine) {
+  .mini:hover {
+    background: var(--color-primary-soft);
+    color: var(--color-primary);
+  }
+}
+
+/* ---------- 窄屏适配 ---------- */
+
+@media (max-width: 360px) {
+  .stats {
+    gap: 6px;
+  }
+
+  .stat {
+    padding: 9px 8px 7px;
+  }
+
+  .statValue {
+    font-size: 18px;
+  }
+
+  .actionTop {
+    font-size: 14px;
+  }
+
+  .title {
+    font-size: 20px;
+  }
+}
+
+/* ---------- 衣柜入口 / 动画壳 ---------- */
+.petStageInner {
+  width: 168px;
+  height: 292px;
+}
+
+.closetBtn {
+  position: absolute;
+  right: -24px;
+  bottom: 6px;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 10px;
+  border: 1px solid rgba(74, 144, 217, 0.28);
+  border-radius: 999px;
+  background: linear-gradient(135deg, #ffffff, #eaf4ff);
+  box-shadow: 0 4px 12px rgba(74, 144, 217, 0.18);
+  color: #32618f;
+  font-size: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.closetIcon {
+  display: inline-flex;
+  color: #4a90d9;
+}
+
+.closetBtn:active {
+  transform: scale(0.96);
+}
+
+/* ---------- 首屏骨架 ---------- */
+.skeletonHero,
+.skeletonBlock,
+.skeletonRow {
+  border-radius: 16px;
+  background: #eef3f9;
+}
+
+.skeletonHero {
+  height: 208px;
+  margin-bottom: 14px;
+}
+
+.skeletonBlock {
+  height: 86px;
+  margin-bottom: 12px;
+}
+
+.skeletonRow {
+  height: 56px;
+}
+
+.shimmer {
+  background-image: linear-gradient(
+    100deg,
+    #eef3f9 20%,
+    #f8fbff 40%,
+    #eef3f9 60%
+  );
+  background-size: 220% 100%;
+  animation: skeletonFlow 1.5s linear infinite;
+}
+
+@keyframes skeletonFlow {
+  from {
+    background-position: 120% 0;
+  }
+  to {
+    background-position: -120% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shimmer {
+    animation: none;
+  }
+}

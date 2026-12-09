@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" role="img" aria-label="细胞水肿图解">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbfdff"/>
+      <stop offset="1" stop-color="#f1f8fd"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.3" fill="#a9c2d8" opacity=".42"/>
+    </pattern>
+    <linearGradient id="organ" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#f4b3a3" stop-opacity=".2"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="340" fill="url(#bg)"/>
+  <circle cx="340" cy="53" r="88" fill="rgba(91,141,239,0.12)"/>
+  <circle cx="54" cy="300" r="98" fill="#d8eee9" opacity=".55"/>
+  <rect width="400" height="340" fill="url(#dots)" opacity=".85"/>
+  <rect x="14" y="14" width="372" height="312" rx="23" fill="#ffffff" stroke="#d8e5f1" stroke-width="1.4"/>
+  <rect x="25" y="25" width="350" height="290" rx="17" fill="#fbfdff" stroke="rgba(91,141,239,0.22)" stroke-width="1"/>
+  <rect x="25" y="25" width="350" height="290" rx="17" fill="url(#organ)"/>
+
+  <g opacity=".55">
+    <path d="M36 77 C72 54 96 74 122 56" fill="none" stroke="rgba(91,141,239,0.55)" stroke-width="2"/>
+    <circle cx="363" cy="92" r="5" fill="#d9ac4d" opacity=".7"/>
+    <circle cx="357" cy="277" r="4" fill="#3f9f96" opacity=".55"/>
+  </g>
+
+  <text x="38" y="50" font-size="11" font-weight="600" fill="#5d7890" letter-spacing="1.4">病理学</text>
+  <text x="362" y="50" font-size="10" fill="#5d7890" text-anchor="end">第一章</text>
+  <text x="362" y="292" font-size="10" fill="#5d7890" text-anchor="end">NO.110</text>
+
+  
+    <g>
+      <ellipse cx="202" cy="174" rx="116" ry="98" fill="#fbe7e1" stroke="#ee8c76" stroke-width="1.6" opacity="1" transform="rotate(-5 202 174)"/>
+      <ellipse cx="252.9608802124858" cy="182.0843260921538" rx="7.014988963957876" ry="5.844948474317789" fill="#ffffff" stroke="none" stroke-width="1.6" opacity="0.8" transform="rotate(3.843810446560383 252.9608802124858 182.0843260921538)"/><ellipse cx="250.13361286371946" cy="207.93409122154117" rx="6.747533531393856" ry="6.2343927482143044" fill="#ffffff" stroke="none" stroke-width="1.6" opacity="0.8" transform="rotate(36.538854241371155 250.13361286371946 207.93409122154117)"/><ellipse cx="267.99961291253567" cy="137.7363794017583" rx="6.407718303613365" ry="7.855296151014045" fill="#ffffff" stroke="none" stroke-width="1.6" opacity="0.8" transform="rotate(12.114887367933989 267.99961291253567 137.7363794017583)"/><ellipse cx="131.3500890880823" cy="145.83333893679082" rx="10.2341357502155" ry="7.449460362317041" fill="#ffffff" stroke="none" stroke-width="1.6" opacity="0.8" transform="rotate(8.496714532375336 131.3500890880823 145.83333893679082)"/><ellipse cx="242.36637268215418" cy="115.93639035709202" rx="11.789423546288162" ry="8.413223012816161" fill="#ffffff" stroke="none" stroke-width="1.6" opacity="0.8" transform="rotate(18.163159424439073 242.36637268215418 115.93639035709202)"/><ellipse cx="213.96073818206787" cy="110.45987225137651" rx="9.308678842149675" ry="5.753044604556635" fill="#ffffff" stroke="none" stroke-width="1.6" opacity="0.8" transform="rotate(2.3191694263368845 213.96073818206787 110.45987225137651)"/><ellipse cx="122.51577418297529" cy="160.8774242270738" rx="6.480995211750269" ry="8.663560963235795" fill="#ffffff" stroke="none" stroke-width="1.6" opacity="0.8" transform="rotate(38.61010826192796 122.51577418297529 160.8774242270738)"/><ellipse cx="234.629239551723" cy="192.37300785258412" rx="7.855333254206926" ry="5.183431933168322" fill="#ffffff" stroke="none" stroke-width="1.6" opacity="0.8" transform="rotate(33.31451013684273 234.629239551723 192.37300785258412)"/><ellipse cx="136.41160044819117" cy="160.3328723460436" rx="8.454565134365112" ry="5.515365873929113" fill="#ffffff" stroke="none" stroke-width="1.6" opacity="0.8" transform="rotate(27.146984692662954 136.41160044819117 160.3328723460436)"/>
+      <circle cx="196" cy="164" r="25" fill="#7e67ad" opacity="0.5"/>
+      <path d="M88 206 C128 230 274 230 316 204" fill="none" stroke="#ee8c76" stroke-width="3" stroke-dasharray="8 6"/>
+      <text x="202" y="286" font-size="14" fill="#ee8c76" text-anchor="middle">胞质疏松 · 气球样变</text>
+    </g>
+  
+  <g>
+    <rect x="34" y="298" width="332" height="28" rx="14" fill="#ffffff" stroke="#d8e5f1" stroke-width="1.2"/>
+    <circle cx="55" cy="312" r="4" fill="#3f9f96"/>
+    <text x="68" y="317" font-size="16" font-weight="600" fill="#15344f">气球样变</text>
+    <circle cx="209" cy="312" r="2.6" fill="#a9c2d8"/>
+    <text x="222" y="317" font-size="16" font-weight="600" fill="#5d7890">水肿极期</text>
+  </g>
+</svg>

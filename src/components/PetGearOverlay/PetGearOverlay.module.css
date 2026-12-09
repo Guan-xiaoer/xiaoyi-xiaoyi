@@ -1,0 +1,41 @@
+/* ============================================================
+ * PetGearOverlay.module.css —— 真实贴图装备层
+ *
+ * 贴图定位参数在 lib/gearVisuals.ts 里按件配置，这里只负责图层与动画。
+ * ============================================================ */
+
+.layer {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  overflow: visible;
+  pointer-events: none;
+}
+
+/* 整身装备贴图：宽高由 GEAR_VISUALS 的内联样式给出，这里只兜底不裁切 */
+.sprite {
+  position: absolute;
+  z-index: 1;
+  display: block;
+  max-width: none;
+  max-height: none;
+  filter: drop-shadow(0 6px 10px rgba(43, 52, 64, 0.14));
+  pointer-events: none;
+  -webkit-user-drag: none;
+  animation: gearFadeIn 260ms ease-out both;
+}
+
+@keyframes gearFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sprite {
+    animation: none;
+  }
+}

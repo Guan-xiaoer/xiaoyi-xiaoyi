@@ -1,0 +1,29 @@
+.wrap {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.svg {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+/* SVG 内文字不继承 body 字号体系，显式指定字体族 */
+.svg text {
+  font-family: var(--font-sans);
+}
+
+.axisLabel {
+  font-size: 11px;
+  fill: var(--color-text-muted);
+  letter-spacing: 0.02em;
+}
+
+.axisValue {
+  font-size: 14px;
+  font-weight: 700;
+  fill: var(--color-text);
+  font-variant-numeric: tabular-nums;
+}

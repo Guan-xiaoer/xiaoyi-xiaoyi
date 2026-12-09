@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" role="img" aria-label="星形胶质细胞图解">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbfdff"/>
+      <stop offset="1" stop-color="#f1f8fd"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.3" fill="#a9c2d8" opacity=".42"/>
+    </pattern>
+    <linearGradient id="organ" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#f4b3a3" stop-opacity=".2"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="340" fill="url(#bg)"/>
+  <circle cx="340" cy="53" r="88" fill="rgba(57,184,166,0.12)"/>
+  <circle cx="54" cy="300" r="98" fill="#d8eee9" opacity=".55"/>
+  <rect width="400" height="340" fill="url(#dots)" opacity=".85"/>
+  <rect x="14" y="14" width="372" height="312" rx="23" fill="#ffffff" stroke="#d8e5f1" stroke-width="1.4"/>
+  <rect x="25" y="25" width="350" height="290" rx="17" fill="#fbfdff" stroke="rgba(57,184,166,0.22)" stroke-width="1"/>
+  <rect x="25" y="25" width="350" height="290" rx="17" fill="url(#organ)"/>
+
+  <g opacity=".55">
+    <path d="M36 77 C72 54 96 74 122 56" fill="none" stroke="rgba(57,184,166,0.55)" stroke-width="2"/>
+    <circle cx="363" cy="92" r="5" fill="#d9ac4d" opacity=".7"/>
+    <circle cx="357" cy="277" r="4" fill="#3f9f96" opacity=".55"/>
+  </g>
+
+  <text x="38" y="50" font-size="11" font-weight="600" fill="#5d7890" letter-spacing="1.4">病理学</text>
+  <text x="362" y="50" font-size="10" fill="#5d7890" text-anchor="end">第十六章</text>
+  <text x="362" y="292" font-size="10" fill="#5d7890" text-anchor="end">NO.192</text>
+
+  <g>
+    <path d="M112 158 C106 116 148 92 188 104 C214 82 278 86 292 116 C334 122 344 172 318 202 C338 242 306 272 274 252 C250 278 212 276 198 252 C160 268 122 238 134 206 C104 190 96 170 112 158Z" fill="#e9d8e9" stroke="#5d7890" stroke-width="2"/>
+    <path d="M202 102 C196 146 200 208 190 264" fill="none" stroke="#7e67ad" stroke-width="2.3" opacity=".55"/>
+    <path d="M142 168 C166 154 184 166 194 186 M262 152 C240 142 220 154 210 176 M150 218 C174 230 190 220 198 200 M268 218 C242 228 226 218 214 204" fill="none" stroke="#7e67ad" stroke-width="2" opacity=".38"/><path d="M170 170 l-18 -12 M170 170 l18 -11 M170 170 l-15 15 M170 170 l14 14" stroke="#7e67ad" stroke-width="2.5" opacity=".45"/><circle cx="170" cy="170" r="5" fill="#7e67ad" opacity="0.7"/><path d="M204 194 l-18 -12 M204 194 l18 -11 M204 194 l-15 15 M204 194 l14 14" stroke="#7e67ad" stroke-width="2.5" opacity=".45"/><circle cx="204" cy="194" r="5" fill="#7e67ad" opacity="0.7"/><path d="M238 170 l-18 -12 M238 170 l18 -11 M238 170 l-15 15 M238 170 l14 14" stroke="#7e67ad" stroke-width="2.5" opacity=".45"/><circle cx="238" cy="170" r="5" fill="#7e67ad" opacity="0.7"/><path d="M272 194 l-18 -12 M272 194 l18 -11 M272 194 l-15 15 M272 194 l14 14" stroke="#7e67ad" stroke-width="2.5" opacity=".45"/><circle cx="272" cy="194" r="5" fill="#7e67ad" opacity="0.7"/><path d="M306 170 l-18 -12 M306 170 l18 -11 M306 170 l-15 15 M306 170 l14 14" stroke="#7e67ad" stroke-width="2.5" opacity=".45"/><circle cx="306" cy="170" r="5" fill="#7e67ad" opacity="0.7"/>
+      <text x="284" y="238" font-size="12" fill="#7e67ad" text-anchor="middle">星形胶质细胞</text></g>
+  
+  <g>
+    <rect x="34" y="298" width="332" height="28" rx="14" fill="#ffffff" stroke="#d8e5f1" stroke-width="1.2"/>
+    <circle cx="55" cy="312" r="4" fill="#3f9f96"/>
+    <text x="68" y="317" font-size="16" font-weight="600" fill="#15344f">星形胶质</text>
+    <circle cx="209" cy="312" r="2.6" fill="#a9c2d8"/>
+    <text x="222" y="317" font-size="16" font-weight="600" fill="#5d7890">罗森塔尔</text>
+  </g>
+</svg>

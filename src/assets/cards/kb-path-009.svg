@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" role="img" aria-label="病理性钙化图解">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbfdff"/>
+      <stop offset="1" stop-color="#f1f8fd"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.3" fill="#a9c2d8" opacity=".42"/>
+    </pattern>
+    <linearGradient id="organ" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#f4b3a3" stop-opacity=".2"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="340" fill="url(#bg)"/>
+  <circle cx="340" cy="53" r="88" fill="rgba(91,141,239,0.12)"/>
+  <circle cx="54" cy="300" r="98" fill="#d8eee9" opacity=".55"/>
+  <rect width="400" height="340" fill="url(#dots)" opacity=".85"/>
+  <rect x="14" y="14" width="372" height="312" rx="23" fill="#ffffff" stroke="#d8e5f1" stroke-width="1.4"/>
+  <rect x="25" y="25" width="350" height="290" rx="17" fill="#fbfdff" stroke="rgba(91,141,239,0.22)" stroke-width="1"/>
+  <rect x="25" y="25" width="350" height="290" rx="17" fill="url(#organ)"/>
+
+  <g opacity=".55">
+    <path d="M36 77 C72 54 96 74 122 56" fill="none" stroke="rgba(91,141,239,0.55)" stroke-width="2"/>
+    <circle cx="363" cy="92" r="5" fill="#d9ac4d" opacity=".7"/>
+    <circle cx="357" cy="277" r="4" fill="#3f9f96" opacity=".55"/>
+  </g>
+
+  <text x="38" y="50" font-size="11" font-weight="600" fill="#5d7890" letter-spacing="1.4">病理学</text>
+  <text x="362" y="50" font-size="10" fill="#5d7890" text-anchor="end">第一章</text>
+  <text x="362" y="292" font-size="10" fill="#5d7890" text-anchor="end">NO.109</text>
+
+  
+    <g>
+      <ellipse cx="202" cy="172" rx="102" ry="82" fill="#f1eef7" stroke="#a9c2d8" stroke-width="1.6" opacity="1" transform="rotate(7 202 172)"/>
+      <circle cx="241.21987607330084" cy="189.57099113427103" r="3.312062276154757" fill="#7e67ad" opacity="0.8"/><circle cx="136.60028177080676" cy="166.3029905948788" r="2.0777586974203586" fill="#4d83bf" opacity="0.8"/><circle cx="228.52012848714367" cy="192.19913801923394" r="3.955267926305533" fill="#4d83bf" opacity="0.8"/><circle cx="235.52285934099928" cy="176.63484697975218" r="3.681540479511023" fill="#7e67ad" opacity="0.8"/><circle cx="162.14346644235775" cy="144.07612273283303" r="4.789559359103441" fill="#4d83bf" opacity="0.8"/><circle cx="252.92480071773753" cy="126.4654131680727" r="4.145736322551966" fill="#4d83bf" opacity="0.8"/><circle cx="161.0344365425408" cy="178.9746300764382" r="3.893586862832308" fill="#7e67ad" opacity="0.8"/><circle cx="236.59537861356512" cy="167.9307350963354" r="3.9475060164928437" fill="#4d83bf" opacity="0.8"/><circle cx="207.77047279523686" cy="218.30752878263593" r="3.7415559098124502" fill="#4d83bf" opacity="0.8"/><circle cx="212.23779434338212" cy="120.5839038528502" r="4.6201781496405605" fill="#7e67ad" opacity="0.8"/><circle cx="237.10901535348967" cy="211.51904004439712" r="4.6459201499819756" fill="#4d83bf" opacity="0.8"/><circle cx="233.43578116735443" cy="214.4319591280073" r="2.9325323820114138" fill="#4d83bf" opacity="0.8"/><circle cx="135.9662749990821" cy="228.62355658598244" r="4.489705584198237" fill="#7e67ad" opacity="0.8"/><circle cx="171.35514649096876" cy="158.04709293693304" r="4.091673791408539" fill="#4d83bf" opacity="0.8"/><circle cx="214.35569829307497" cy="145.64086390472949" r="5.054255150258541" fill="#4d83bf" opacity="0.8"/><circle cx="260.9107179171406" cy="132.7662379462272" r="3.160916681587696" fill="#7e67ad" opacity="0.8"/><circle cx="204.38947268528864" cy="133.431186478585" r="4.168950970470906" fill="#4d83bf" opacity="0.8"/><circle cx="216.07388806995004" cy="120.7368350289762" r="4.318265441060067" fill="#4d83bf" opacity="0.8"/><circle cx="237.88301401771605" cy="183.47714901715517" r="4.005868682265282" fill="#7e67ad" opacity="0.8"/><circle cx="152.55276937503368" cy="146.35011660680175" r="4.013661600649357" fill="#4d83bf" opacity="0.8"/><circle cx="257.15589365689084" cy="194.66324306838214" r="3.6833330102264883" fill="#4d83bf" opacity="0.8"/><circle cx="277.3675811314024" cy="226.75696483626962" r="4.934090362489224" fill="#7e67ad" opacity="0.8"/><circle cx="172.89506583008915" cy="205.7590969633311" r="5.107694835215807" fill="#4d83bf" opacity="0.8"/><circle cx="149.8850899352692" cy="116.79593229480088" r="3.553719275444746" fill="#4d83bf" opacity="0.8"/><circle cx="156.835736236535" cy="214.2905904520303" r="3.8559264317154884" fill="#7e67ad" opacity="0.8"/><circle cx="214.73786432296038" cy="223.09962384216487" r="2.5191279843449594" fill="#4d83bf" opacity="0.8"/><circle cx="186.78135748021305" cy="172.68981911987066" r="4.7902008555829525" fill="#4d83bf" opacity="0.8"/><circle cx="144.5534801413305" cy="156.85703038051724" r="4.620329512655735" fill="#7e67ad" opacity="0.8"/><circle cx="148.92792995786294" cy="129.29889983311296" r="3.2068430051207546" fill="#4d83bf" opacity="0.8"/><circle cx="202.66509933397174" cy="176.63325229473412" r="3.48307056799531" fill="#4d83bf" opacity="0.8"/><circle cx="172.1149377943948" cy="132.39942323230207" r="4.6888605512678625" fill="#7e67ad" opacity="0.8"/><circle cx="177.2314588725567" cy="123.5628901310265" r="2.3324324771761895" fill="#4d83bf" opacity="0.8"/><circle cx="162.66601021168754" cy="198.90132453106344" r="3.67227917611599" fill="#4d83bf" opacity="0.8"/><circle cx="134.65278931660578" cy="114.61747990734875" r="3.4970033481717113" fill="#7e67ad" opacity="0.8"/>
+      <text x="202" y="272" font-size="14" fill="#4d83bf" text-anchor="middle">蓝色颗粒状钙盐</text>
+    </g>
+  
+  <g>
+    <rect x="34" y="298" width="332" height="28" rx="14" fill="#ffffff" stroke="#d8e5f1" stroke-width="1.2"/>
+    <circle cx="55" cy="312" r="4" fill="#3f9f96"/>
+    <text x="68" y="317" font-size="16" font-weight="600" fill="#15344f">蓝色颗粒</text>
+    <circle cx="209" cy="312" r="2.6" fill="#a9c2d8"/>
+    <text x="222" y="317" font-size="16" font-weight="600" fill="#5d7890">异位沉积</text>
+  </g>
+</svg>

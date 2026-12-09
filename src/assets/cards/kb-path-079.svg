@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" role="img" aria-label="畸胎瘤图解">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbfdff"/>
+      <stop offset="1" stop-color="#f1f8fd"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.3" fill="#a9c2d8" opacity=".42"/>
+    </pattern>
+    <linearGradient id="organ" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#f4b3a3" stop-opacity=".2"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="340" fill="url(#bg)"/>
+  <circle cx="340" cy="53" r="88" fill="rgba(57,184,166,0.12)"/>
+  <circle cx="54" cy="300" r="98" fill="#d8eee9" opacity=".55"/>
+  <rect width="400" height="340" fill="url(#dots)" opacity=".85"/>
+  <rect x="14" y="14" width="372" height="312" rx="23" fill="#ffffff" stroke="#d8e5f1" stroke-width="1.4"/>
+  <rect x="25" y="25" width="350" height="290" rx="17" fill="#fbfdff" stroke="rgba(57,184,166,0.22)" stroke-width="1"/>
+  <rect x="25" y="25" width="350" height="290" rx="17" fill="url(#organ)"/>
+
+  <g opacity=".55">
+    <path d="M36 77 C72 54 96 74 122 56" fill="none" stroke="rgba(57,184,166,0.55)" stroke-width="2"/>
+    <circle cx="363" cy="92" r="5" fill="#d9ac4d" opacity=".7"/>
+    <circle cx="357" cy="277" r="4" fill="#3f9f96" opacity=".55"/>
+  </g>
+
+  <text x="38" y="50" font-size="11" font-weight="600" fill="#5d7890" letter-spacing="1.4">病理学</text>
+  <text x="362" y="50" font-size="10" fill="#5d7890" text-anchor="end">第十四章</text>
+  <text x="362" y="292" font-size="10" fill="#5d7890" text-anchor="end">NO.179</text>
+
+  
+    <g>
+      <ellipse cx="204" cy="180" rx="92" ry="74" fill="#f4e8de" stroke="#5d7890" stroke-width="2"/>
+      <ellipse cx="204" cy="180" rx="78" ry="60" fill="#fbf1d4" opacity=".6"/>
+      <path d="M217.46365711465478 154.6366793033667 C181.03157633217052 154.14299589581788 256.70842774026096 190.25356469117105 226.66002923529595 185.757686547935" fill="none" stroke="#946b51" stroke-width="2"/><path d="M239.0196085711941 183.22212324663997 C189.11764885298908 130.34548183903098 250.76110660284758 186.3744383584708 211.26021883729845 182.51649967581034" fill="none" stroke="#946b51" stroke-width="2"/><path d="M243.50356775987893 185.94172600843012 C222.61184901930392 130.31485807849094 197.2697321306914 196.49821759201586 227.3583748312667 205.00261906534433" fill="none" stroke="#946b51" stroke-width="2"/><path d="M196.07820885349065 142.24538753181696 C184.31568408152089 164.5483778626658 247.811129482463 207.82400156371295 220.70958205964416 188.54264104366302" fill="none" stroke="#946b51" stroke-width="2"/><path d="M216.5382163701579 141.83365985751152 C228.68958540260792 179.678433209192 205.44536700099707 198.09809060115367 247.5631517060101 175.9896675348282" fill="none" stroke="#946b51" stroke-width="2"/><path d="M208.66671320330352 170.6329752774909 C199.4993558502756 172.03898559790105 222.18027411494404 212.55385963246226 223.71894962061197 202.8413775973022" fill="none" stroke="#946b51" stroke-width="2"/><path d="M228.44782077521086 168.37220860784873 C172.2485201410018 172.9462829604745 190.75857721921057 206.13383004255593 245.29319953080267 190.9829847216606" fill="none" stroke="#946b51" stroke-width="2"/><path d="M244.75521685555577 184.30531020415947 C228.81984539330006 139.50290729524568 199.25394656602293 205.93637690506876 220.04079540725797 211.3335050754249" fill="none" stroke="#946b51" stroke-width="2"/><path d="M170.20279040560126 170.12197917886078 C225.97780119627714 175.8602781407535 231.89384756423533 183.89698081836104 223.15582164376974 207.0577985793352" fill="none" stroke="#946b51" stroke-width="2"/><path d="M204.18760364037007 147.91786534897983 C196.5073390887119 166.01267375051975 210.5849710535258 206.75170873757452 236.62270990386605 204.38352888077497" fill="none" stroke="#946b51" stroke-width="2"/><path d="M194.2259841542691 181.63826185185462 C179.5112070813775 157.48758799862117 231.497878680937 204.86424741800874 227.69684328511357 184.22412605583668" fill="none" stroke="#946b51" stroke-width="2"/><path d="M238.66709241084754 175.3766154134646 C219.03307012282312 141.4517057663761 247.58876957837492 180.70424916036427 225.55242315400392 219.94155601784587" fill="none" stroke="#946b51" stroke-width="2"/>
+      <circle cx="174" cy="206" r="9" fill="#ffffff" stroke="#5d7890" stroke-width="1.5"/><circle cx="202" cy="215" r="9" fill="#ffffff" stroke="#5d7890" stroke-width="1.5"/><circle cx="230" cy="206" r="9" fill="#ffffff" stroke="#5d7890" stroke-width="1.5"/>
+    </g>
+  
+  <g>
+    <rect x="34" y="298" width="332" height="28" rx="14" fill="#ffffff" stroke="#d8e5f1" stroke-width="1.2"/>
+    <circle cx="55" cy="312" r="4" fill="#3f9f96"/>
+    <text x="68" y="317" font-size="16" font-weight="600" fill="#15344f">囊性</text>
+    <circle cx="209" cy="312" r="2.6" fill="#a9c2d8"/>
+    <text x="222" y="317" font-size="16" font-weight="600" fill="#5d7890">毛发/皮脂</text>
+  </g>
+</svg>

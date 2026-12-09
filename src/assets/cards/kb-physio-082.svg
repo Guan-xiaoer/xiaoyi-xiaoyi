@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" role="img" aria-label="急性呼吸窘迫综合征图解">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbfdff"/>
+      <stop offset="1" stop-color="#f1f8fd"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.3" fill="#a9c2d8" opacity=".42"/>
+    </pattern>
+    <linearGradient id="organ" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#f4b3a3" stop-opacity=".2"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="340" fill="url(#bg)"/>
+  <circle cx="340" cy="53" r="88" fill="rgba(57,184,166,0.12)"/>
+  <circle cx="54" cy="300" r="98" fill="#d8eee9" opacity=".55"/>
+  <rect width="400" height="340" fill="url(#dots)" opacity=".85"/>
+  <rect x="14" y="14" width="372" height="312" rx="23" fill="#ffffff" stroke="#d8e5f1" stroke-width="1.4"/>
+  <rect x="25" y="25" width="350" height="290" rx="17" fill="#fbfdff" stroke="rgba(57,184,166,0.22)" stroke-width="1"/>
+  <rect x="25" y="25" width="350" height="290" rx="17" fill="url(#organ)"/>
+
+  <g opacity=".55">
+    <path d="M36 77 C72 54 96 74 122 56" fill="none" stroke="rgba(57,184,166,0.55)" stroke-width="2"/>
+    <circle cx="363" cy="92" r="5" fill="#d9ac4d" opacity=".7"/>
+    <circle cx="357" cy="277" r="4" fill="#3f9f96" opacity=".55"/>
+  </g>
+
+  <text x="38" y="50" font-size="11" font-weight="600" fill="#5d7890" letter-spacing="1.4">病理生理学</text>
+  <text x="362" y="50" font-size="10" fill="#5d7890" text-anchor="end"></text>
+  <text x="362" y="292" font-size="10" fill="#5d7890" text-anchor="end">NO.082</text>
+
+  
+    <g>
+      <path d="M204 86 L204 126" fill="none" stroke="#5d7890" stroke-width="9"/>
+      <circle cx="160" cy="154" r="34" fill="#fae1dc" stroke="#5d7890" stroke-width="1.6"/><circle cx="160" cy="154" r="18.700000000000003" fill="#ffffff" opacity=".3"/><circle cx="218" cy="140" r="28" fill="#f8cfc8" stroke="#5d7890" stroke-width="1.6"/><circle cx="218" cy="140" r="15.400000000000002" fill="#ffffff" opacity=".3"/><circle cx="258" cy="176" r="31" fill="#fae1dc" stroke="#5d7890" stroke-width="1.6"/><circle cx="258" cy="176" r="17.05" fill="#ffffff" opacity=".3"/><circle cx="190" cy="204" r="32" fill="#f8cfc8" stroke="#5d7890" stroke-width="1.6"/><circle cx="190" cy="204" r="17.6" fill="#ffffff" opacity=".3"/><circle cx="236" cy="222" r="25" fill="#fae1dc" stroke="#5d7890" stroke-width="1.6"/><circle cx="236" cy="222" r="13.750000000000002" fill="#ffffff" opacity=".3"/>
+      <path d="M100 120 C126 188 112 236 154 270" fill="none" stroke="#4d83bf" stroke-width="8" opacity=".55"/>
+      <circle cx="234.22813967010006" cy="162.6728773494251" r="4.856978703290224" fill="#dcebf8" opacity="0.8"/><circle cx="232.1723665758036" cy="232.21403044462204" r="5.855184926884249" fill="#dcebf8" opacity="0.8"/><circle cx="275.1410637111403" cy="143.09745014924556" r="5.530855726217851" fill="#dcebf8" opacity="0.8"/><circle cx="213.95326965721324" cy="223.19641177123412" r="4.224142570281401" fill="#dcebf8" opacity="0.8"/><circle cx="208.74928951170295" cy="203.45710703916848" r="5.420807398157194" fill="#dcebf8" opacity="0.8"/><circle cx="249.86688637314364" cy="154.91244354797527" r="3.1466372807044536" fill="#dcebf8" opacity="0.8"/><circle cx="210.2707673870027" cy="170.21746128378436" r="7.583993868436664" fill="#dcebf8" opacity="0.8"/><circle cx="201.71550806425512" cy="237.060468937736" r="4.541419172426686" fill="#dcebf8" opacity="0.8"/><circle cx="218.9367385553196" cy="225.01548519870266" r="3.3935912367887795" fill="#dcebf8" opacity="0.8"/><circle cx="283.8712670765817" cy="176.51782571850345" r="6.016278804279864" fill="#dcebf8" opacity="0.8"/><circle cx="216.02361070690677" cy="215.93323907395825" r="7.201906714588404" fill="#dcebf8" opacity="0.8"/><circle cx="233.10958068817854" cy="182.25915652280673" r="3.164400541689247" fill="#dcebf8" opacity="0.8"/><circle cx="274.8258191286586" cy="147.27482052100822" r="7.630250094924122" fill="#dcebf8" opacity="0.8"/><circle cx="194.9562404290773" cy="222.19734892295673" r="3.813552289037034" fill="#dcebf8" opacity="0.8"/><circle cx="176.58707342855632" cy="223.33833298226818" r="3.794878168962896" fill="#dcebf8" opacity="0.8"/><circle cx="208.75905336719006" cy="161.92331911809742" r="6.176914934301749" fill="#dcebf8" opacity="0.8"/>
+      <path d="M130 120 C168 104 258 112 300 142" fill="none" stroke="#ee8c76" stroke-width="7" opacity=".7"/>
+    </g>
+  
+  <g>
+    <rect x="34" y="298" width="332" height="28" rx="14" fill="#ffffff" stroke="#d8e5f1" stroke-width="1.2"/>
+    <circle cx="55" cy="312" r="4" fill="#3f9f96"/>
+    <text x="68" y="317" font-size="16" font-weight="600" fill="#15344f">肺泡-毛细血管损伤</text>
+    <circle cx="209" cy="312" r="2.6" fill="#a9c2d8"/>
+    <text x="222" y="317" font-size="16" font-weight="600" fill="#5d7890">顽固低氧</text>
+  </g>
+</svg>

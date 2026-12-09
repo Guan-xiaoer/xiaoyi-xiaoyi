@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" role="img" aria-label="淋巴瘤图解">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbfdff"/>
+      <stop offset="1" stop-color="#f1f8fd"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.3" fill="#a9c2d8" opacity=".42"/>
+    </pattern>
+    <linearGradient id="organ" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#f4b3a3" stop-opacity=".2"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="340" fill="url(#bg)"/>
+  <circle cx="340" cy="53" r="88" fill="rgba(226,177,76,0.12)"/>
+  <circle cx="54" cy="300" r="98" fill="#d8eee9" opacity=".55"/>
+  <rect width="400" height="340" fill="url(#dots)" opacity=".85"/>
+  <rect x="14" y="14" width="372" height="312" rx="23" fill="#ffffff" stroke="#d8e5f1" stroke-width="1.4"/>
+  <rect x="25" y="25" width="350" height="290" rx="17" fill="#fbfdff" stroke="rgba(226,177,76,0.22)" stroke-width="1"/>
+  <rect x="25" y="25" width="350" height="290" rx="17" fill="url(#organ)"/>
+
+  <g opacity=".55">
+    <path d="M36 77 C72 54 96 74 122 56" fill="none" stroke="rgba(226,177,76,0.55)" stroke-width="2"/>
+    <circle cx="363" cy="92" r="5" fill="#d9ac4d" opacity=".7"/>
+    <circle cx="357" cy="277" r="4" fill="#3f9f96" opacity=".55"/>
+  </g>
+
+  <text x="38" y="50" font-size="11" font-weight="600" fill="#5d7890" letter-spacing="1.4">病理学</text>
+  <text x="362" y="50" font-size="10" fill="#5d7890" text-anchor="end">第十二章</text>
+  <text x="362" y="292" font-size="10" fill="#5d7890" text-anchor="end">NO.165</text>
+
+  
+    <g>
+      <path d="M150 132 C120 154 120 202 150 224 C180 244 252 242 276 214 C304 182 288 136 254 126 C222 116 184 118 150 132Z" fill="#f0c7bf" stroke="#5d7890" stroke-width="2"/>
+      <circle cx="160" cy="148" r="13" fill="#fbf1d4" stroke="#d9ac4d" stroke-width="1.2"/><circle cx="210" cy="148" r="13" fill="#fbf1d4" stroke="#d9ac4d" stroke-width="1.2"/><circle cx="260" cy="148" r="13" fill="#fbf1d4" stroke="#d9ac4d" stroke-width="1.2"/><circle cx="160" cy="200" r="13" fill="#fbf1d4" stroke="#d9ac4d" stroke-width="1.2"/><circle cx="210" cy="200" r="13" fill="#fbf1d4" stroke="#d9ac4d" stroke-width="1.2"/><circle cx="260" cy="200" r="13" fill="#fbf1d4" stroke="#d9ac4d" stroke-width="1.2"/>
+      <circle cx="208.34859679841963" cy="184.9758040370189" r="8.245885711163282" fill="#e7ddf3" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="208.34859679841963" cy="184.9758040370189" r="3.1334365702420475" fill="#7e67ad" opacity=".55"/><circle cx="167.8814222232557" cy="190.739224038515" r="7.757297784090042" fill="#7e67ad" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="167.8814222232557" cy="190.739224038515" r="2.947773157954216" fill="#7e67ad" opacity=".55"/><circle cx="223.5395332519578" cy="166.79612688885172" r="6.519710297696292" fill="#ee8c76" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="223.5395332519578" cy="166.79612688885172" r="2.4774899131245913" fill="#7e67ad" opacity=".55"/><circle cx="192.82445350739408" cy="145.6254427523428" r="7.7587437350302935" fill="#e7ddf3" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="192.82445350739408" cy="145.6254427523428" r="2.9483226193115115" fill="#7e67ad" opacity=".55"/><circle cx="194.30448377280786" cy="202.05817451289295" r="5.750821828842163" fill="#7e67ad" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="194.30448377280786" cy="202.05817451289295" r="2.185312294960022" fill="#7e67ad" opacity=".55"/><circle cx="201.12049487695384" cy="182.09315290961231" r="8.083303606137633" fill="#ee8c76" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="201.12049487695384" cy="182.09315290961231" r="3.0716553703323006" fill="#7e67ad" opacity=".55"/><circle cx="225.43568671281471" cy="169.3197183377482" r="7.200662739574909" fill="#e7ddf3" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="225.43568671281471" cy="169.3197183377482" r="2.7362518410384657" fill="#7e67ad" opacity=".55"/><circle cx="208.5665098577229" cy="168.98543940509268" r="6.307186160236597" fill="#7e67ad" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="208.5665098577229" cy="168.98543940509268" r="2.396730740889907" fill="#7e67ad" opacity=".55"/><circle cx="213.45366191200893" cy="179.67834842782918" r="6.1625080313533545" fill="#ee8c76" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="213.45366191200893" cy="179.67834842782918" r="2.341753051914275" fill="#7e67ad" opacity=".55"/><circle cx="225.54771556437834" cy="153.1235379497682" r="5.988991276361048" fill="#e7ddf3" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="225.54771556437834" cy="153.1235379497682" r="2.2758166850171984" fill="#7e67ad" opacity=".55"/><circle cx="210.73688848692484" cy="153.1344675580513" r="5.634516415186226" fill="#7e67ad" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="210.73688848692484" cy="153.1344675580513" r="2.141116237770766" fill="#7e67ad" opacity=".55"/><circle cx="221.56785636974018" cy="149.04432617795376" r="7.180261886678636" fill="#ee8c76" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="221.56785636974018" cy="149.04432617795376" r="2.7284995169378816" fill="#7e67ad" opacity=".55"/><circle cx="191.78712020041183" cy="176.32517693783103" r="8.981068321503699" fill="#e7ddf3" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="191.78712020041183" cy="176.32517693783103" r="3.4128059621714057" fill="#7e67ad" opacity=".55"/><circle cx="172.96619730447537" cy="164.46156356003243" r="5.87875054590404" fill="#7e67ad" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="172.96619730447537" cy="164.46156356003243" r="2.2339252074435354" fill="#7e67ad" opacity=".55"/><circle cx="191.34411119344333" cy="195.36908067203663" r="8.886158624663949" fill="#ee8c76" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="191.34411119344333" cy="195.36908067203663" r="3.3767402773723005" fill="#7e67ad" opacity=".55"/><circle cx="204.8671838665431" cy="145.42157981660907" r="6.524881248362362" fill="#e7ddf3" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="204.8671838665431" cy="145.42157981660907" r="2.479454874377698" fill="#7e67ad" opacity=".55"/><circle cx="197.1673046876391" cy="164.9570104360701" r="9.090516739524901" fill="#7e67ad" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="197.1673046876391" cy="164.9570104360701" r="3.4543963610194623" fill="#7e67ad" opacity=".55"/><circle cx="175.33684502396642" cy="192.11612283604558" r="7.28910303954035" fill="#ee8c76" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="175.33684502396642" cy="192.11612283604558" r="2.7698591550253333" fill="#7e67ad" opacity=".55"/><circle cx="197.12461563363755" cy="158.14887445893623" r="5.848478686995804" fill="#e7ddf3" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="197.12461563363755" cy="158.14887445893623" r="2.222421901058406" fill="#7e67ad" opacity=".55"/><circle cx="220.70426371124358" cy="157.87874249347442" r="7.545674256049097" fill="#7e67ad" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="220.70426371124358" cy="157.87874249347442" r="2.867356217298657" fill="#7e67ad" opacity=".55"/>
+    </g>
+  
+  <g>
+    <rect x="34" y="298" width="332" height="28" rx="14" fill="#ffffff" stroke="#d8e5f1" stroke-width="1.2"/>
+    <circle cx="55" cy="312" r="4" fill="#3f9f96"/>
+    <text x="68" y="317" font-size="16" font-weight="600" fill="#15344f">淋巴结肿大</text>
+    <circle cx="209" cy="312" r="2.6" fill="#a9c2d8"/>
+    <text x="222" y="317" font-size="16" font-weight="600" fill="#5d7890">免疫表型</text>
+  </g>
+</svg>

@@ -1,0 +1,98 @@
+/* 底部 TabBar：固定 + 居中 + 安全区 */
+
+.bar {
+  position: fixed;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  z-index: 120;
+
+  width: 100%;
+  max-width: var(--content-max);
+  height: calc(var(--tabbar-height) + var(--safe-bottom));
+  padding-bottom: var(--safe-bottom);
+
+  display: flex;
+  align-items: stretch;
+
+  background: rgba(255, 255, 255, 0.94);
+  border-top: 1px solid var(--color-border);
+  /* 桌面端轻微毛玻璃；不支持时自动退化为纯白背景 */
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.item {
+  flex: 1 1 0;
+  min-width: 0;
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+
+  color: var(--color-text-muted);
+  font-size: 12px;
+  line-height: 1.2;
+  transition: color 0.16s ease, transform 0.16s ease;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.item:active {
+  transform: scale(0.96);
+}
+
+.icon {
+  display: grid;
+  place-items: center;
+  color: #8395a8;
+  line-height: 1;
+  transition: color 0.16s ease, transform 0.16s ease;
+}
+
+.label {
+  font-size: 12px;
+  letter-spacing: 0.02em;
+}
+
+/* 激活态：主色 + 图标彩色 + 顶部短横线 */
+.itemActive {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.itemActive .icon {
+  color: var(--color-primary);
+  transform: translateY(-1px) scale(1.04);
+}
+
+.dot {
+  position: absolute;
+  top: 0;
+  width: 22px;
+  height: 3px;
+  border-radius: 0 0 3px 3px;
+  background: transparent;
+  transition: background 0.16s ease;
+}
+
+.itemActive .dot {
+  background: var(--color-primary);
+}
+
+/* 桌面端加分隔线，避免五个入口糊在一起 */
+@media (pointer: fine) and (min-width: 768px) {
+  .item + .item::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 12px;
+    bottom: 12px;
+    width: 1px;
+    background: var(--color-border);
+    opacity: 0.7;
+  }
+}

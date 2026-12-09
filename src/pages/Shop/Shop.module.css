@@ -1,0 +1,363 @@
+.page {
+  width: 100%;
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 16px 16px 26px;
+}
+
+.hero {
+  position: relative;
+}
+
+.titleRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.title {
+  font-size: 23px;
+  font-weight: 750;
+  line-height: 1.3;
+  letter-spacing: 0.01em;
+}
+
+.subtitle {
+  margin-top: 4px;
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+
+.wallet {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 34px;
+  padding: 0 11px;
+  border: 1px solid #eed9a6;
+  border-radius: 999px;
+  background: #fff8e7;
+  color: #94691d;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.bonusCard {
+  margin-top: 14px;
+  padding: 13px 14px;
+  border: 1px solid rgba(74, 144, 217, 0.2);
+  border-radius: var(--radius-md);
+  background:
+    radial-gradient(circle at 100% 0%, rgba(120, 180, 235, 0.2), transparent 46%),
+    var(--color-surface);
+  box-shadow: var(--shadow-soft);
+}
+
+.bonusTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #32618f;
+}
+
+.capTag {
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: var(--color-primary);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.bonusTrack {
+  height: 7px;
+  margin-top: 10px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #e5edf6;
+}
+
+.bonusFill {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #83b6e8, var(--color-primary));
+  transition: width 0.3s ease;
+}
+
+.bonusMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px 14px;
+  margin-top: 7px;
+  font-size: 10px;
+  color: var(--color-text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.notice {
+  margin-top: 10px;
+  padding: 8px 11px;
+  border: 1px solid rgba(47, 163, 107, 0.24);
+  border-radius: 9px;
+  background: #edf9f2;
+  color: #257a52;
+  font-size: 12px;
+}
+
+.noticeError {
+  border-color: rgba(229, 72, 77, 0.22);
+  background: #fff1f1;
+  color: #bd393e;
+}
+
+.categories {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 16px;
+}
+
+.category {
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-soft);
+}
+
+.categoryHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 13px;
+  border-bottom: 1px solid #edf1f6;
+  background: #fbfcfe;
+}
+
+.categoryTitle {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.categoryTitle h2 {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.categoryTitle p {
+  margin-top: 1px;
+  overflow: hidden;
+  color: var(--color-text-muted);
+  font-size: 10px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.categoryIcon {
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: var(--color-primary-soft);
+}
+
+.categoryBonus {
+  flex: 0 0 auto;
+  color: var(--color-primary);
+  font-size: 15px;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+}
+
+.items {
+  display: flex;
+  flex-direction: column;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 92px;
+  padding: 12px;
+  border-bottom: 1px solid #f0f3f7;
+}
+
+.item:last-child {
+  border-bottom: none;
+}
+
+.itemOwned {
+  background: #fafbfc;
+}
+
+.itemIcon {
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid #e5edf5;
+  border-radius: 12px;
+  background: #f4f8fc;
+}
+
+.itemOwned .itemIcon {
+  filter: grayscale(0.75);
+  opacity: 0.65;
+}
+
+.itemInfo {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.itemNameRow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.itemNameRow h3 {
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.bonusTag {
+  padding: 0 5px;
+  border-radius: 4px;
+  background: var(--color-primary-soft);
+  color: #32618f;
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 1.6;
+  white-space: nowrap;
+}
+
+.itemDesc {
+  margin-top: 3px;
+  color: var(--color-text-muted);
+  font-size: 11px;
+  line-height: 1.45;
+}
+
+.itemMeta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 3px 9px;
+  margin-top: 5px;
+  color: #8a98a9;
+  font-size: 9px;
+}
+
+.price {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  color: #a27222;
+  font-size: 10px;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+
+.ownedText {
+  color: var(--color-success);
+}
+
+.buyBtn {
+  flex: 0 0 auto;
+  min-width: 62px;
+  min-height: 38px;
+  padding: 0 10px;
+  border-radius: 10px;
+  background: var(--color-primary);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  transition: transform 0.16s ease, opacity 0.16s ease;
+}
+
+.buyBtn:not(:disabled):active {
+  transform: scale(0.97);
+}
+
+.buyBtn:disabled {
+  background: #e5eaf0;
+  color: #8b98a8;
+  cursor: default;
+}
+
+.buyOwned {
+  background: #edf1f5;
+  color: #8a98a8;
+}
+
+.footNote {
+  margin-top: 17px;
+  color: var(--color-text-muted);
+  font-size: 11px;
+  line-height: 1.65;
+  text-align: center;
+}
+
+.state {
+  padding: 48px 16px;
+  color: var(--color-text-muted);
+  font-size: 13px;
+  text-align: center;
+}
+
+@media (max-width: 390px) {
+  .page {
+    padding-right: 12px;
+    padding-left: 12px;
+  }
+
+  .item {
+    gap: 8px;
+    padding: 11px 9px;
+  }
+
+  .itemIcon {
+    width: 36px;
+    height: 36px;
+    font-size: 18px;
+  }
+
+  .buyBtn {
+    min-width: 56px;
+    padding: 0 7px;
+    font-size: 10px;
+  }
+}
+
+@media (min-width: 640px) {
+  .items {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .item {
+    border-right: 1px solid #f0f3f7;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bonusFill,
+  .buyBtn {
+    transition-duration: 0.01ms;
+  }
+}

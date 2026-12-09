@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" role="img" aria-label="结核病图解">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbfdff"/>
+      <stop offset="1" stop-color="#f1f8fd"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.3" fill="#a9c2d8" opacity=".42"/>
+    </pattern>
+    <linearGradient id="organ" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#f4b3a3" stop-opacity=".2"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="340" fill="url(#bg)"/>
+  <circle cx="340" cy="53" r="88" fill="rgba(226,177,76,0.12)"/>
+  <circle cx="54" cy="300" r="98" fill="#d8eee9" opacity=".55"/>
+  <rect width="400" height="340" fill="url(#dots)" opacity=".85"/>
+  <rect x="14" y="14" width="372" height="312" rx="23" fill="#ffffff" stroke="#d8e5f1" stroke-width="1.4"/>
+  <rect x="25" y="25" width="350" height="290" rx="17" fill="#fbfdff" stroke="rgba(226,177,76,0.22)" stroke-width="1"/>
+  <rect x="25" y="25" width="350" height="290" rx="17" fill="url(#organ)"/>
+
+  <g opacity=".55">
+    <path d="M36 77 C72 54 96 74 122 56" fill="none" stroke="rgba(226,177,76,0.55)" stroke-width="2"/>
+    <circle cx="363" cy="92" r="5" fill="#d9ac4d" opacity=".7"/>
+    <circle cx="357" cy="277" r="4" fill="#3f9f96" opacity=".55"/>
+  </g>
+
+  <text x="38" y="50" font-size="11" font-weight="600" fill="#5d7890" letter-spacing="1.4">病理学</text>
+  <text x="362" y="50" font-size="10" fill="#5d7890" text-anchor="end">第十八章</text>
+  <text x="362" y="292" font-size="10" fill="#5d7890" text-anchor="end">NO.205</text>
+
+  
+    <g>
+      <path d="M197 72 L197 130" fill="none" stroke="#5d7890" stroke-width="9" stroke-linecap="round"/>
+      <path d="M197 124 L170 108 M203 124 L230 108" stroke="#4d83bf" stroke-width="3.5" opacity=".6" fill="none"/>
+      <path d="M194 126 C164 108 128 112 112 140 C94 168 96 214 110 244 C126 274 168 280 192 266 L194 242Z" fill="#f4c3ba" stroke="#5d7890" stroke-width="1.8"/>
+      <path d="M206 126 C234 106 272 112 288 142 C306 172 302 220 286 250 C270 278 226 280 208 264 L206 242Z" fill="#f4c3ba" stroke="#5d7890" stroke-width="1.8"/>
+      <path d="M238 146 C278 130 306 154 300 186 C294 220 266 226 244 208 C226 188 224 160 238 146Z" fill="#fbf1d4" stroke="#d9ac4d" stroke-width="2"/>
+      <ellipse cx="268" cy="174" rx="18" ry="14" fill="#ffffff" stroke="#d9ac4d" stroke-width="2"/>
+      <circle cx="255.92634691722515" cy="166.5444300042645" r="6.1794654075056314" fill="#fbf1d4" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="255.92634691722515" cy="166.5444300042645" r="2.34819685485214" fill="#7e67ad" opacity=".55"/><circle cx="268.24376288952334" cy="166.42952567088122" r="7.942809677682817" fill="#d9ac4d" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="268.24376288952334" cy="166.42952567088122" r="3.0182676775194706" fill="#7e67ad" opacity=".55"/><circle cx="277.0902557590868" cy="181.00352528027076" r="7.360272211953998" fill="#ee8c76" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="277.0902557590868" cy="181.00352528027076" r="2.7969034405425193" fill="#7e67ad" opacity=".55"/><circle cx="260.4112871899994" cy="165.8234388656735" r="9.246699063107371" fill="#fbf1d4" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="260.4112871899994" cy="165.8234388656735" r="3.5137456439808012" fill="#7e67ad" opacity=".55"/><circle cx="268.2396466316791" cy="166.44203993912515" r="8.963672576472163" fill="#d9ac4d" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="268.2396466316791" cy="166.44203993912515" r="3.406195579059422" fill="#7e67ad" opacity=".55"/><circle cx="273.6837551087372" cy="175.7300420169608" r="7.406765467487276" fill="#ee8c76" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="273.6837551087372" cy="175.7300420169608" r="2.814570877645165" fill="#7e67ad" opacity=".55"/><circle cx="270.33672912770345" cy="183.27934514858077" r="5.9443035479635" fill="#fbf1d4" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="270.33672912770345" cy="183.27934514858077" r="2.25883534822613" fill="#7e67ad" opacity=".55"/><circle cx="266.16450758850823" cy="185.98180880414893" r="5.673393204808235" fill="#d9ac4d" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="266.16450758850823" cy="185.98180880414893" r="2.1558894178271295" fill="#7e67ad" opacity=".55"/>
+      <path d="M174 144 C158 174 156 210 166 242 M226 144 C242 174 244 210 234 242" fill="none" stroke="#fbf1d4" stroke-width="3" opacity=".55"/>
+    </g>
+  
+  <g>
+    <rect x="34" y="298" width="332" height="28" rx="14" fill="#ffffff" stroke="#d8e5f1" stroke-width="1.2"/>
+    <circle cx="55" cy="312" r="4" fill="#3f9f96"/>
+    <text x="68" y="317" font-size="16" font-weight="600" fill="#15344f">空洞</text>
+    <circle cx="209" cy="312" r="2.6" fill="#a9c2d8"/>
+    <text x="222" y="317" font-size="16" font-weight="600" fill="#5d7890">肾结核</text>
+  </g>
+</svg>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" role="img" aria-label="绒毛膜癌图解">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbfdff"/>
+      <stop offset="1" stop-color="#f1f8fd"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.3" fill="#a9c2d8" opacity=".42"/>
+    </pattern>
+    <linearGradient id="organ" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#f4b3a3" stop-opacity=".2"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="340" fill="url(#bg)"/>
+  <circle cx="340" cy="53" r="88" fill="rgba(138,123,240,0.12)"/>
+  <circle cx="54" cy="300" r="98" fill="#d8eee9" opacity=".55"/>
+  <rect width="400" height="340" fill="url(#dots)" opacity=".85"/>
+  <rect x="14" y="14" width="372" height="312" rx="23" fill="#ffffff" stroke="#d8e5f1" stroke-width="1.4"/>
+  <rect x="25" y="25" width="350" height="290" rx="17" fill="#fbfdff" stroke="rgba(138,123,240,0.22)" stroke-width="1"/>
+  <rect x="25" y="25" width="350" height="290" rx="17" fill="url(#organ)"/>
+
+  <g opacity=".55">
+    <path d="M36 77 C72 54 96 74 122 56" fill="none" stroke="rgba(138,123,240,0.55)" stroke-width="2"/>
+    <circle cx="363" cy="92" r="5" fill="#d9ac4d" opacity=".7"/>
+    <circle cx="357" cy="277" r="4" fill="#3f9f96" opacity=".55"/>
+  </g>
+
+  <text x="38" y="50" font-size="11" font-weight="600" fill="#5d7890" letter-spacing="1.4">病理学</text>
+  <text x="362" y="50" font-size="10" fill="#5d7890" text-anchor="end">第十四章</text>
+  <text x="362" y="292" font-size="10" fill="#5d7890" text-anchor="end">NO.180</text>
+
+  
+    <g>
+      <ellipse cx="202" cy="180" rx="92" ry="72" fill="#f1c9c7" stroke="#5d7890" stroke-width="2" opacity=".7"/>
+      <path d="M202 180 C230 162 258 156 258 180" fill="none" stroke="#ee8c76" stroke-width="3" opacity=".8"/><circle cx="258" cy="180" r="7" fill="#fbf1d4"/><path d="M202 180 C226.2487113059643 185 250.49742261192858 179 250.49742261192858 203" fill="none" stroke="#ee8c76" stroke-width="3" opacity=".8"/><circle cx="250.49742261192858" cy="203" r="7" fill="#fbf1d4"/><path d="M202 180 C216 201.83716857408416 230 195.83716857408416 230 219.83716857408416" fill="none" stroke="#ee8c76" stroke-width="3" opacity=".8"/><circle cx="230" cy="219.83716857408416" r="7" fill="#fbf1d4"/><path d="M202 180 C202 208 202 202 202 226" fill="none" stroke="#ee8c76" stroke-width="3" opacity=".8"/><circle cx="202" cy="226" r="7" fill="#fbf1d4"/><path d="M202 180 C188 201.8371685740842 174 195.8371685740842 174 219.8371685740842" fill="none" stroke="#ee8c76" stroke-width="3" opacity=".8"/><circle cx="174" cy="219.8371685740842" r="7" fill="#fbf1d4"/><path d="M202 180 C177.7512886940357 185 153.50257738807142 179 153.50257738807142 203" fill="none" stroke="#ee8c76" stroke-width="3" opacity=".8"/><circle cx="153.50257738807142" cy="203" r="7" fill="#fbf1d4"/><path d="M202 180 C174 162 146 156 146 180" fill="none" stroke="#ee8c76" stroke-width="3" opacity=".8"/><circle cx="146" cy="180" r="7" fill="#fbf1d4"/><path d="M202 180 C177.75128869403574 139 153.50257738807144 133 153.50257738807144 157" fill="none" stroke="#ee8c76" stroke-width="3" opacity=".8"/><circle cx="153.50257738807144" cy="157" r="7" fill="#fbf1d4"/><path d="M202 180 C188 122.16283142591584 173.99999999999997 116.16283142591584 173.99999999999997 140.16283142591584" fill="none" stroke="#ee8c76" stroke-width="3" opacity=".8"/><circle cx="173.99999999999997" cy="140.16283142591584" r="7" fill="#fbf1d4"/><path d="M202 180 C202 116 202 110 202 134" fill="none" stroke="#ee8c76" stroke-width="3" opacity=".8"/><circle cx="202" cy="134" r="7" fill="#fbf1d4"/><path d="M202 180 C216 122.16283142591584 230 116.16283142591584 230 140.16283142591584" fill="none" stroke="#ee8c76" stroke-width="3" opacity=".8"/><circle cx="230" cy="140.16283142591584" r="7" fill="#fbf1d4"/><path d="M202 180 C226.24871130596426 138.99999999999997 250.49742261192856 132.99999999999997 250.49742261192856 156.99999999999997" fill="none" stroke="#ee8c76" stroke-width="3" opacity=".8"/><circle cx="250.49742261192856" cy="156.99999999999997" r="7" fill="#fbf1d4"/>
+      <circle cx="181.1902946772139" cy="180.9308206351521" r="5.863591167144477" fill="#7e67ad" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="181.1902946772139" cy="180.9308206351521" r="2.2281646435149014" fill="#7e67ad" opacity=".55"/><circle cx="173.43333033941485" cy="179.36676676003285" r="9.278781535103917" fill="#ee8c76" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="173.43333033941485" cy="179.36676676003285" r="3.5259369833394887" fill="#7e67ad" opacity=".55"/><circle cx="192.44157064808425" cy="200.63195686057554" r="8.793737432919443" fill="#d95353" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="192.44157064808425" cy="200.63195686057554" r="3.3416202245093882" fill="#7e67ad" opacity=".55"/><circle cx="163.01724901780327" cy="184.37266925391435" r="7.391331593506038" fill="#7e67ad" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="163.01724901780327" cy="184.37266925391435" r="2.8087060055322945" fill="#7e67ad" opacity=".55"/><circle cx="237.42640290778274" cy="186.70244745218903" r="5.607715622521937" fill="#ee8c76" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="237.42640290778274" cy="186.70244745218903" r="2.130931936558336" fill="#7e67ad" opacity=".55"/><circle cx="171.74934538578654" cy="157.40495848062835" r="6.493880990892649" fill="#d95353" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="171.74934538578654" cy="157.40495848062835" r="2.4676747765392064" fill="#7e67ad" opacity=".55"/><circle cx="191.35238559863498" cy="149.55777626118896" r="7.433568482287228" fill="#7e67ad" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="191.35238559863498" cy="149.55777626118896" r="2.824756023269147" fill="#7e67ad" opacity=".55"/><circle cx="208.85080646202238" cy="200.43169077400754" r="9.461415582336485" fill="#ee8c76" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="208.85080646202238" cy="200.43169077400754" r="3.5953379212878644" fill="#7e67ad" opacity=".55"/><circle cx="203.954582890637" cy="190.21412946297946" r="6.690748301334679" fill="#d95353" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="203.954582890637" cy="190.21412946297946" r="2.5424843545071782" fill="#7e67ad" opacity=".55"/><circle cx="173.86565916998137" cy="177.3595051743706" r="7.7067148284986615" fill="#7e67ad" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="173.86565916998137" cy="177.3595051743706" r="2.9285516348294913" fill="#7e67ad" opacity=".55"/><circle cx="171.16660023361595" cy="162.70153600424533" r="6.383734695613384" fill="#ee8c76" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="171.16660023361595" cy="162.70153600424533" r="2.425819184333086" fill="#7e67ad" opacity=".55"/><circle cx="195.63779205478428" cy="169.08985723515892" r="6.1681224182248116" fill="#d95353" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="195.63779205478428" cy="169.08985723515892" r="2.3438865189254283" fill="#7e67ad" opacity=".55"/><circle cx="213.31288481144736" cy="209.26371536991638" r="8.045753821730614" fill="#7e67ad" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="213.31288481144736" cy="209.26371536991638" r="3.0573864522576333" fill="#7e67ad" opacity=".55"/><circle cx="214.1916134471348" cy="196.9557251156046" r="7.8165904358029366" fill="#ee8c76" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="214.1916134471348" cy="196.9557251156046" r="2.970304365605116" fill="#7e67ad" opacity=".55"/><circle cx="243.25749049068824" cy="171.88382698841852" r="5.716225187294185" fill="#d95353" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="243.25749049068824" cy="171.88382698841852" r="2.1721655711717904" fill="#7e67ad" opacity=".55"/><circle cx="206.27905354755043" cy="170.05357106538256" r="9.138868954963982" fill="#7e67ad" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="206.27905354755043" cy="170.05357106538256" r="3.472770202886313" fill="#7e67ad" opacity=".55"/><circle cx="199.2782597420009" cy="171.55593596047544" r="6.289776585996151" fill="#ee8c76" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="199.2782597420009" cy="171.55593596047544" r="2.3901151026785374" fill="#7e67ad" opacity=".55"/><circle cx="232.94625296547403" cy="176.92739070199437" r="7.3969032457098365" fill="#d95353" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="232.94625296547403" cy="176.92739070199437" r="2.810823233369738" fill="#7e67ad" opacity=".55"/>
+    </g>
+  
+  <g>
+    <rect x="34" y="298" width="332" height="28" rx="14" fill="#ffffff" stroke="#d8e5f1" stroke-width="1.2"/>
+    <circle cx="55" cy="312" r="4" fill="#3f9f96"/>
+    <text x="68" y="317" font-size="16" font-weight="600" fill="#15344f">滋养细胞</text>
+    <circle cx="209" cy="312" r="2.6" fill="#a9c2d8"/>
+    <text x="222" y="317" font-size="16" font-weight="600" fill="#5d7890">化疗敏感</text>
+  </g>
+</svg>

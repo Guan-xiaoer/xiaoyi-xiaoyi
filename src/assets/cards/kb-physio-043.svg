@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" role="img" aria-label="创伤后应激障碍图解">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbfdff"/>
+      <stop offset="1" stop-color="#f1f8fd"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.3" fill="#a9c2d8" opacity=".42"/>
+    </pattern>
+    <linearGradient id="organ" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#f4b3a3" stop-opacity=".2"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="340" fill="url(#bg)"/>
+  <circle cx="340" cy="53" r="88" fill="rgba(91,141,239,0.12)"/>
+  <circle cx="54" cy="300" r="98" fill="#d8eee9" opacity=".55"/>
+  <rect width="400" height="340" fill="url(#dots)" opacity=".85"/>
+  <rect x="14" y="14" width="372" height="312" rx="23" fill="#ffffff" stroke="#d8e5f1" stroke-width="1.4"/>
+  <rect x="25" y="25" width="350" height="290" rx="17" fill="#fbfdff" stroke="rgba(91,141,239,0.22)" stroke-width="1"/>
+  <rect x="25" y="25" width="350" height="290" rx="17" fill="url(#organ)"/>
+
+  <g opacity=".55">
+    <path d="M36 77 C72 54 96 74 122 56" fill="none" stroke="rgba(91,141,239,0.55)" stroke-width="2"/>
+    <circle cx="363" cy="92" r="5" fill="#d9ac4d" opacity=".7"/>
+    <circle cx="357" cy="277" r="4" fill="#3f9f96" opacity=".55"/>
+  </g>
+
+  <text x="38" y="50" font-size="11" font-weight="600" fill="#5d7890" letter-spacing="1.4">病理生理学</text>
+  <text x="362" y="50" font-size="10" fill="#5d7890" text-anchor="end"></text>
+  <text x="362" y="292" font-size="10" fill="#5d7890" text-anchor="end">NO.043</text>
+
+  
+    <g>
+      <ellipse cx="136" cy="126" rx="38" ry="28" fill="#e7ddf3" stroke="#5d7890" stroke-width="2"/>
+      <path d="M164 140 C192 158 196 186 214 202" fill="none" stroke="#ee8c76" stroke-width="4" stroke-dasharray="8 5"/>
+      <path d="M164 146 C182 168 160 196 158 220" fill="none" stroke="#4d83bf" stroke-width="3" stroke-dasharray="7 5"/>
+      <path d="M188 118 C158 104 128 130 136 162 C142 190 168 210 190 224 C214 208 238 188 244 160 C250 128 218 104 188 118Z" fill="#e7ddf3" stroke="#5d7890" stroke-width="2"/>
+      <path d="M168 154 C180 144 192 160 204 150 M158 180 C174 170 188 186 202 176" fill="none" stroke="#7e67ad" stroke-width="2" opacity=".45"/>
+      <circle cx="252" cy="196" r="24" fill="#ffffff" stroke="#4d83bf" stroke-width="1.8"/>
+      <path d="M252 184 L252 198 L262 204" fill="none" stroke="#4d83bf" stroke-width="2"/>
+      <text x="252" y="234" font-size="10" fill="#4d83bf" text-anchor="middle">延迟</text>
+      
+    </g>
+  
+  <g>
+    <rect x="34" y="298" width="332" height="28" rx="14" fill="#ffffff" stroke="#d8e5f1" stroke-width="1.2"/>
+    <circle cx="55" cy="312" r="4" fill="#3f9f96"/>
+    <text x="68" y="317" font-size="16" font-weight="600" fill="#15344f">延迟出现</text>
+    <circle cx="209" cy="312" r="2.6" fill="#a9c2d8"/>
+    <text x="222" y="317" font-size="16" font-weight="600" fill="#5d7890">精神障碍</text>
+  </g>
+</svg>

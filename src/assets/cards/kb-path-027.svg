@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" role="img" aria-label="中性粒细胞图解">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbfdff"/>
+      <stop offset="1" stop-color="#f1f8fd"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.3" fill="#a9c2d8" opacity=".42"/>
+    </pattern>
+    <linearGradient id="organ" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#f4b3a3" stop-opacity=".2"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="340" fill="url(#bg)"/>
+  <circle cx="340" cy="53" r="88" fill="rgba(138,123,240,0.12)"/>
+  <circle cx="54" cy="300" r="98" fill="#d8eee9" opacity=".55"/>
+  <rect width="400" height="340" fill="url(#dots)" opacity=".85"/>
+  <rect x="14" y="14" width="372" height="312" rx="23" fill="#ffffff" stroke="#d8e5f1" stroke-width="1.4"/>
+  <rect x="25" y="25" width="350" height="290" rx="17" fill="#fbfdff" stroke="rgba(138,123,240,0.22)" stroke-width="1"/>
+  <rect x="25" y="25" width="350" height="290" rx="17" fill="url(#organ)"/>
+
+  <g opacity=".55">
+    <path d="M36 77 C72 54 96 74 122 56" fill="none" stroke="rgba(138,123,240,0.55)" stroke-width="2"/>
+    <circle cx="363" cy="92" r="5" fill="#d9ac4d" opacity=".7"/>
+    <circle cx="357" cy="277" r="4" fill="#3f9f96" opacity=".55"/>
+  </g>
+
+  <text x="38" y="50" font-size="11" font-weight="600" fill="#5d7890" letter-spacing="1.4">病理学</text>
+  <text x="362" y="50" font-size="10" fill="#5d7890" text-anchor="end">第四章</text>
+  <text x="362" y="292" font-size="10" fill="#5d7890" text-anchor="end">NO.127</text>
+
+  
+    <g>
+      
+  <path d="M54 180 C120 142 164 220 218 194 C268 170 308 144 350 166" fill="none" stroke="#a9c2d8" stroke-width="53" stroke-linecap="round" opacity=".55"/>
+  <path d="M54 180 C120 142 164 220 218 194 C268 170 308 144 350 166" fill="none" stroke="#f6c9c6" stroke-width="48" stroke-linecap="round"/>
+  <path d="M54 180 C120 142 164 220 218 194 C268 170 308 144 350 166" fill="none" stroke="#fff6f4" stroke-width="40" stroke-linecap="round"/>
+
+      
+      
+  <g transform="translate(104 176) rotate(0)">
+    <ellipse rx="12" ry="11" fill="#fae1dc" stroke="#5d7890" stroke-width="1.8"/>
+    <ellipse cx="1.92" cy="-1.1" rx="3.84" ry="3.3" fill="#7e67ad" opacity=".62"/>
+    
+  </g>
+  <g transform="translate(146 191.14647772654214) rotate(0)">
+    <ellipse rx="12" ry="11" fill="#e7ddf3" stroke="#5d7890" stroke-width="1.8"/>
+    <ellipse cx="1.92" cy="-1.1" rx="3.84" ry="3.3" fill="#7e67ad" opacity=".62"/>
+    
+  </g>
+  <g transform="translate(188 192.36735368286227) rotate(0)">
+    <ellipse rx="12" ry="11" fill="#fae1dc" stroke="#5d7890" stroke-width="1.8"/>
+    <ellipse cx="1.92" cy="-1.1" rx="3.84" ry="3.3" fill="#7e67ad" opacity=".62"/>
+    
+  </g>
+  <g transform="translate(230 178.5401601450776) rotate(0)">
+    <ellipse rx="12" ry="11" fill="#e7ddf3" stroke="#5d7890" stroke-width="1.8"/>
+    <ellipse cx="1.92" cy="-1.1" rx="3.84" ry="3.3" fill="#7e67ad" opacity=".62"/>
+    
+  </g>
+  <g transform="translate(272 162.3775550844573) rotate(0)">
+    <ellipse rx="12" ry="11" fill="#fae1dc" stroke="#5d7890" stroke-width="1.8"/>
+    <ellipse cx="1.92" cy="-1.1" rx="3.84" ry="3.3" fill="#7e67ad" opacity=".62"/>
+    
+  </g>
+  <g transform="translate(314 158.7393630560635) rotate(0)">
+    <ellipse rx="12" ry="11" fill="#e7ddf3" stroke="#5d7890" stroke-width="1.8"/>
+    <ellipse cx="1.92" cy="-1.1" rx="3.84" ry="3.3" fill="#7e67ad" opacity=".62"/>
+    
+  </g>
+  <g transform="translate(356 170.97052103241933) rotate(0)">
+    <ellipse rx="12" ry="11" fill="#fae1dc" stroke="#5d7890" stroke-width="1.8"/>
+    <ellipse cx="1.92" cy="-1.1" rx="3.84" ry="3.3" fill="#7e67ad" opacity=".62"/>
+    
+  </g>
+      
+  <g>
+    <line x1="190" y1="230" x2="190" y2="210" stroke="#d95353" stroke-width="2"
+       stroke-linecap="round"/>
+    <path d="M190 210 l-10 -5 l2 10 z" fill="#d95353" transform="rotate(-90 190 210)"/>
+  </g>
+      
+  <circle cx="220" cy="176" r="4.5" fill="#d95353"/>
+  <circle cx="220" cy="176" r="8" fill="none" stroke="#d95353" stroke-width="1.2" opacity=".45"/>
+    </g>
+  
+  <g>
+    <rect x="34" y="298" width="332" height="28" rx="14" fill="#ffffff" stroke="#d8e5f1" stroke-width="1.2"/>
+    <circle cx="55" cy="312" r="4" fill="#3f9f96"/>
+    <text x="68" y="317" font-size="16" font-weight="600" fill="#15344f">趋化聚集</text>
+    <circle cx="209" cy="312" r="2.6" fill="#a9c2d8"/>
+    <text x="222" y="317" font-size="16" font-weight="600" fill="#5d7890">吞噬杀菌</text>
+  </g>
+</svg>

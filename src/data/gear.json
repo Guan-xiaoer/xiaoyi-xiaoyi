@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "note": "bonus 为小数（0.2 = +20%）；5 小类，类内取最高、跨类相加，总加成封顶 +50%；只作用于题次经验",
+  "categories": [
+    { "key": "diagnostic", "name": "诊断器械", "order": 1 },
+    { "key": "surgical", "name": "基础手术器械", "order": 2 },
+    { "key": "protection", "name": "防护用品", "order": 3 },
+    { "key": "badge", "name": "身份胸牌", "order": 4 },
+    { "key": "study", "name": "学习工具", "order": 5 }
+  ],
+  "items": [
+    { "gearId": "stethoscope", "name": "听诊器", "category": "diagnostic", "price": 3000, "bonus": 0.2, "unlockLv": 1, "desc": "入门第一件，心音呼吸音都能听见" },
+    { "gearId": "pulse-oximeter", "name": "指脉氧夹", "category": "diagnostic", "price": 2000, "bonus": 0.08, "unlockLv": 1, "desc": "便宜好用，SpO2 秒读" },
+    { "gearId": "sphygmomanometer", "name": "电子血压计", "category": "diagnostic", "price": 9000, "bonus": 0.25, "unlockLv": 1, "desc": "告别手动打气，数值稳定" },
+    { "gearId": "headlight-loupe", "name": "医用头灯+放大镜", "category": "diagnostic", "price": 18000, "bonus": 0.28, "unlockLv": 1, "desc": "细节控的标配，看得更清楚" },
+    { "gearId": "laryngoscope", "name": "麻醉喉镜", "category": "diagnostic", "price": 25000, "bonus": 0.3, "unlockLv": 1, "desc": "气道管理硬核装备，本类最高" },
+
+    { "gearId": "towel-clip", "name": "巾钳", "category": "surgical", "price": 800, "bonus": 0.04, "unlockLv": 1, "desc": "铺巾第一步" },
+    { "gearId": "surgical-forceps", "name": "医用镊", "category": "surgical", "price": 1200, "bonus": 0.06, "unlockLv": 1, "desc": "夹持、分离都靠它" },
+    { "gearId": "suture-needle", "name": "缝合针", "category": "surgical", "price": 1000, "bonus": 0.05, "unlockLv": 1, "desc": "缝合练习的开始" },
+    { "gearId": "scalpel", "name": "手术刀柄+刀片", "category": "surgical", "price": 1500, "bonus": 0.08, "unlockLv": 1, "desc": "切开是外科的第一课" },
+    { "gearId": "surgical-scissors", "name": "手术剪", "category": "surgical", "price": 2000, "bonus": 0.1, "unlockLv": 1, "desc": "剪开、游离，手感关键" },
+    { "gearId": "tissue-forceps", "name": "组织钳", "category": "surgical", "price": 2500, "bonus": 0.09, "unlockLv": 1, "desc": "组织牵引不滑脱" },
+    { "gearId": "needle-holder", "name": "持针器", "category": "surgical", "price": 3000, "bonus": 0.12, "unlockLv": 1, "desc": "夹针稳，缝合才顺" },
+    { "gearId": "retractor", "name": "拉钩", "category": "surgical", "price": 3000, "bonus": 0.11, "unlockLv": 1, "desc": "暴露术野" },
+    { "gearId": "hemostat", "name": "止血钳", "category": "surgical", "price": 3500, "bonus": 0.15, "unlockLv": 1, "desc": "止血是本类最高加成件" },
+
+    { "gearId": "mask", "name": "口罩", "category": "protection", "price": 600, "bonus": 0.03, "unlockLv": 1, "desc": "最基础也是最必要的" },
+    { "gearId": "n95-goggles", "name": "N95+护目镜", "category": "protection", "price": 4000, "bonus": 0.1, "unlockLv": 1, "desc": "呼吸道与眼结膜双重防护" },
+    { "gearId": "hazmat-suit", "name": "全套防护服", "category": "protection", "price": 15000, "bonus": 0.15, "unlockLv": 1, "desc": "三级防护，接触传染病人必备" },
+
+    { "gearId": "badge-intern", "name": "实习胸牌", "category": "badge", "price": 1000, "bonus": 0.05, "unlockLv": 1, "desc": "实习医生身份认证" },
+    { "gearId": "badge-attending", "name": "主治胸牌", "category": "badge", "price": 8000, "bonus": 0.12, "unlockLv": 1, "desc": "主治医师身份认证" },
+    { "gearId": "badge-director", "name": "主任胸牌", "category": "badge", "price": 40000, "bonus": 0.2, "unlockLv": 8, "desc": "主任医师身份认证，Lv8 解锁" },
+
+    { "gearId": "notebook", "name": "笔记本", "category": "study", "price": 1200, "bonus": 0.06, "unlockLv": 1, "desc": "手写笔记，记忆更牢" },
+    { "gearId": "tablet", "name": "平板", "category": "study", "price": 6000, "bonus": 0.12, "unlockLv": 1, "desc": "电子题库随身带" },
+    { "gearId": "dual-screen", "name": "双屏工作站", "category": "study", "price": 18000, "bonus": 0.18, "unlockLv": 1, "desc": "题解与笔记并排，本类最高" }
+  ]
+}

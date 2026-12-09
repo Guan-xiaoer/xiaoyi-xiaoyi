@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" role="img" aria-label="肺气肿图解">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbfdff"/>
+      <stop offset="1" stop-color="#f1f8fd"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.3" fill="#a9c2d8" opacity=".42"/>
+    </pattern>
+    <linearGradient id="organ" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#f4b3a3" stop-opacity=".2"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="340" fill="url(#bg)"/>
+  <circle cx="340" cy="53" r="88" fill="rgba(138,123,240,0.12)"/>
+  <circle cx="54" cy="300" r="98" fill="#d8eee9" opacity=".55"/>
+  <rect width="400" height="340" fill="url(#dots)" opacity=".85"/>
+  <rect x="14" y="14" width="372" height="312" rx="23" fill="#ffffff" stroke="#d8e5f1" stroke-width="1.4"/>
+  <rect x="25" y="25" width="350" height="290" rx="17" fill="#fbfdff" stroke="rgba(138,123,240,0.22)" stroke-width="1"/>
+  <rect x="25" y="25" width="350" height="290" rx="17" fill="url(#organ)"/>
+
+  <g opacity=".55">
+    <path d="M36 77 C72 54 96 74 122 56" fill="none" stroke="rgba(138,123,240,0.55)" stroke-width="2"/>
+    <circle cx="363" cy="92" r="5" fill="#d9ac4d" opacity=".7"/>
+    <circle cx="357" cy="277" r="4" fill="#3f9f96" opacity=".55"/>
+  </g>
+
+  <text x="38" y="50" font-size="11" font-weight="600" fill="#5d7890" letter-spacing="1.4">病理学</text>
+  <text x="362" y="50" font-size="10" fill="#5d7890" text-anchor="end">第十章</text>
+  <text x="362" y="292" font-size="10" fill="#5d7890" text-anchor="end">NO.155</text>
+
+  
+    <g>
+      <path d="M197 72 L197 130" fill="none" stroke="#5d7890" stroke-width="9" stroke-linecap="round"/>
+      <path d="M197 124 L170 108 M203 124 L230 108" stroke="#4d83bf" stroke-width="3.5" opacity=".6" fill="none"/>
+      <path d="M194 126 C164 108 128 112 112 140 C94 168 96 214 110 244 C126 274 168 280 192 266 L194 242Z" fill="#f4c3ba" stroke="#5d7890" stroke-width="1.8"/>
+      <path d="M206 126 C234 106 272 112 288 142 C306 172 302 220 286 250 C270 278 226 280 208 264 L206 242Z" fill="#f4c3ba" stroke="#5d7890" stroke-width="1.8"/>
+      <circle cx="176.4432752188295" cy="211.80719372164458" r="16.261743226088583" fill="#ffffff" stroke="#a9c2d8" stroke-width="1.5"/><circle cx="150.15550729632378" cy="147.3773495675996" r="13.042995024472475" fill="#ffffff" stroke="#a9c2d8" stroke-width="1.5"/><circle cx="178.2238449100405" cy="228.48411415610462" r="12.536249315366149" fill="#ffffff" stroke="#a9c2d8" stroke-width="1.5"/><circle cx="163.8725110888481" cy="162.49048283696175" r="9.337651642039418" fill="#ffffff" stroke="#a9c2d8" stroke-width="1.5"/><circle cx="222.1527865305543" cy="196.6985754929483" r="18.348406151868403" fill="#ffffff" stroke="#a9c2d8" stroke-width="1.5"/><circle cx="282.42604780755937" cy="207.41301379539073" r="11.120562798343599" fill="#ffffff" stroke="#a9c2d8" stroke-width="1.5"/><circle cx="186.54619550704956" cy="211.5977926272899" r="9.138030471280217" fill="#ffffff" stroke="#a9c2d8" stroke-width="1.5"/><circle cx="154.58500335551798" cy="239.51256517507136" r="9.467958524823189" fill="#ffffff" stroke="#a9c2d8" stroke-width="1.5"/>
+      <path d="M174 144 C158 174 156 210 166 242 M226 144 C242 174 244 210 234 242" fill="none" stroke="#fbf1d4" stroke-width="3" opacity=".55"/>
+    </g>
+  
+  <g>
+    <rect x="34" y="298" width="332" height="28" rx="14" fill="#ffffff" stroke="#d8e5f1" stroke-width="1.2"/>
+    <circle cx="55" cy="312" r="4" fill="#3f9f96"/>
+    <text x="68" y="317" font-size="16" font-weight="600" fill="#15344f">肺泡间隔破坏</text>
+    <circle cx="209" cy="312" r="2.6" fill="#a9c2d8"/>
+    <text x="222" y="317" font-size="16" font-weight="600" fill="#5d7890">肺弹性↓</text>
+  </g>
+</svg>

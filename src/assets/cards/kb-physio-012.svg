@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" role="img" aria-label="水中毒图解">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbfdff"/>
+      <stop offset="1" stop-color="#f1f8fd"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.3" fill="#a9c2d8" opacity=".42"/>
+    </pattern>
+    <linearGradient id="organ" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#f4b3a3" stop-opacity=".2"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="340" fill="url(#bg)"/>
+  <circle cx="340" cy="53" r="88" fill="rgba(138,123,240,0.12)"/>
+  <circle cx="54" cy="300" r="98" fill="#d8eee9" opacity=".55"/>
+  <rect width="400" height="340" fill="url(#dots)" opacity=".85"/>
+  <rect x="14" y="14" width="372" height="312" rx="23" fill="#ffffff" stroke="#d8e5f1" stroke-width="1.4"/>
+  <rect x="25" y="25" width="350" height="290" rx="17" fill="#fbfdff" stroke="rgba(138,123,240,0.22)" stroke-width="1"/>
+  <rect x="25" y="25" width="350" height="290" rx="17" fill="url(#organ)"/>
+
+  <g opacity=".55">
+    <path d="M36 77 C72 54 96 74 122 56" fill="none" stroke="rgba(138,123,240,0.55)" stroke-width="2"/>
+    <circle cx="363" cy="92" r="5" fill="#d9ac4d" opacity=".7"/>
+    <circle cx="357" cy="277" r="4" fill="#3f9f96" opacity=".55"/>
+  </g>
+
+  <text x="38" y="50" font-size="11" font-weight="600" fill="#5d7890" letter-spacing="1.4">病理生理学</text>
+  <text x="362" y="50" font-size="10" fill="#5d7890" text-anchor="end"></text>
+  <text x="362" y="292" font-size="10" fill="#5d7890" text-anchor="end">NO.012</text>
+
+  
+    <g>
+      <path d="M70 154 C100 128 138 170 168 148 C198 126 236 166 264 148 C290 130 318 146 334 164" fill="none" stroke="#a9c2d8" stroke-width="2" stroke-dasharray="7 5"/>
+      <ellipse cx="202" cy="186" rx="82" ry="68" fill="#fae1dc" stroke="#5d7890" stroke-width="2"/>
+      <ellipse cx="202" cy="186" rx="54" ry="42" fill="#f6c9c6" opacity=".5"/>
+      <circle cx="230.34074851498008" cy="192.69547907682136" r="3.8977115536108613" fill="#3f9f96" opacity="0.55"/><circle cx="248.45294858328998" cy="167.47737540258095" r="4.901278068544343" fill="#3f9f96" opacity="0.55"/><circle cx="246.2931482461281" cy="201.36116328742355" r="2.6982679788488895" fill="#3f9f96" opacity="0.55"/><circle cx="212.65082113211975" cy="221.4611980188638" r="3.4009438471402973" fill="#3f9f96" opacity="0.55"/><circle cx="218.9844787530601" cy="143.78013239847496" r="3.695101177552715" fill="#3f9f96" opacity="0.55"/><circle cx="218.2293825140223" cy="152.87641797680408" r="5.25814938172698" fill="#3f9f96" opacity="0.55"/><circle cx="209.80186216672882" cy="202.70364876836538" r="2.6128822409082204" fill="#3f9f96" opacity="0.55"/><circle cx="218.96990180946887" cy="185.238838091027" r="3.0882206151727587" fill="#3f9f96" opacity="0.55"/><circle cx="249.53032607398927" cy="202.45943160401657" r="4.522807202069089" fill="#3f9f96" opacity="0.55"/><circle cx="234.4989631655626" cy="156.84497654763982" r="3.644728324841708" fill="#3f9f96" opacity="0.55"/>
+      <path d="M104 228 C146 254 262 252 300 224" fill="none" stroke="#3f9f96" stroke-width="3" stroke-dasharray="7 5"/>
+      
+      <text x="202" y="288" font-size="13" fill="#3f9f96" text-anchor="middle">细胞肿胀 · 水潴留</text>
+    </g>
+  
+  <g>
+    <rect x="34" y="298" width="332" height="28" rx="14" fill="#ffffff" stroke="#d8e5f1" stroke-width="1.2"/>
+    <circle cx="55" cy="312" r="4" fill="#3f9f96"/>
+    <text x="68" y="317" font-size="16" font-weight="600" fill="#15344f">水潴留</text>
+    <circle cx="209" cy="312" r="2.6" fill="#a9c2d8"/>
+    <text x="222" y="317" font-size="16" font-weight="600" fill="#5d7890">低钠血症</text>
+  </g>
+</svg>

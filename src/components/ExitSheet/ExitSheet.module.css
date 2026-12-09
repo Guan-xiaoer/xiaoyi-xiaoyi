@@ -1,0 +1,184 @@
+/* 退出结算面板 */
+
+.wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-text);
+  line-height: 1.4;
+}
+
+.subtitle {
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+
+/* 结算中 */
+.settling {
+  padding: 42px 0 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  color: var(--color-text-muted);
+  font-size: 13px;
+}
+
+.spinner {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 3px solid #dde5ee;
+  border-top-color: var(--color-primary);
+  animation: spin 0.9s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* 三列数字 */
+.figure {
+  margin: 14px 0 10px;
+  padding: 14px 10px;
+  display: flex;
+  background: var(--color-bg);
+  border-radius: var(--radius-md);
+}
+
+.cell {
+  flex: 1 1 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.cellValue {
+  font-size: 21px;
+  font-weight: 700;
+  color: var(--color-text);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.2;
+}
+
+.cellValuePrimary {
+  color: var(--color-primary);
+}
+
+.cellLabel {
+  font-size: 11px;
+  color: var(--color-text-muted);
+}
+
+/* 收益行 */
+.rewardRow {
+  display: flex;
+  gap: 10px;
+}
+
+.reward {
+  flex: 1 1 0;
+  padding: 12px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.rewardValue {
+  font-size: 18px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-text);
+}
+
+.rewardValueExp {
+  color: #2f7fd4;
+}
+
+.rewardValueCoin {
+  color: #c98a1c;
+}
+
+.rewardLabel {
+  font-size: 11px;
+  color: var(--color-text-muted);
+}
+
+.bonusLine,
+.cardLine,
+.extraLine {
+  margin-top: 10px;
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.bonusLine {
+  color: #8a5b00;
+  background: linear-gradient(180deg, #fff8e3 0%, #ffe9b5 100%);
+  border: 1px solid #f0d18a;
+  font-weight: 600;
+}
+
+.cardLine {
+  color: #1f7a4d;
+  background: #edf9f2;
+  border: 1px solid #c9ecd8;
+  font-weight: 600;
+}
+
+.extraLine {
+  color: var(--color-text-muted);
+  background: var(--color-bg);
+  font-weight: 400;
+}
+
+.errorLine {
+  margin-top: 10px;
+  font-size: 12px;
+  color: var(--color-error);
+}
+
+.actions {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.primaryBtn {
+  width: 100%;
+  min-height: 48px;
+  border-radius: var(--radius-md);
+  background: var(--color-primary);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.primaryBtn:disabled {
+  opacity: 0.5;
+}
+
+.ghostBtn {
+  width: 100%;
+  min-height: 44px;
+  border-radius: var(--radius-md);
+  background: transparent;
+  border: 1px solid var(--color-border);
+  color: var(--color-text-muted);
+  font-size: 14px;
+}

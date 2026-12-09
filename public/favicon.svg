@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="小医小医">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7CBCEC" />
+      <stop offset="0.55" stop-color="#4A90D9" />
+      <stop offset="1" stop-color="#3A78C4" />
+    </linearGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.5" />
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <rect x="4" y="4" width="120" height="120" rx="30" fill="url(#bg)" />
+  <rect x="4" y="4" width="120" height="58" rx="30" fill="url(#gloss)" />
+
+  <g fill="#ffffff">
+    <rect x="50" y="20" width="22" height="58" rx="7" />
+    <rect x="32" y="38" width="58" height="22" rx="7" />
+  </g>
+
+  <g stroke="#ffffff" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M92 46c0 16 0 26-10 32" stroke-width="5" />
+    <path d="M104 46c0 16 0 26 10 32" stroke-width="5" opacity="0.75" />
+    <path d="M78 78c0 14 9 22 20 22s20-8 20-22" stroke-width="5" />
+  </g>
+  <circle cx="98" cy="104" r="9" fill="#ffffff" />
+  <circle cx="98" cy="104" r="4" fill="#4A90D9" />
+
+  <circle cx="30" cy="26" r="6" fill="#ffffff" opacity="0.5" />
+</svg>

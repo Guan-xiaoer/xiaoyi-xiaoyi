@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" role="img" aria-label="尿毒症图解">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbfdff"/>
+      <stop offset="1" stop-color="#f1f8fd"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.3" fill="#a9c2d8" opacity=".42"/>
+    </pattern>
+    <linearGradient id="organ" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#f4b3a3" stop-opacity=".2"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="340" fill="url(#bg)"/>
+  <circle cx="340" cy="53" r="88" fill="rgba(91,141,239,0.12)"/>
+  <circle cx="54" cy="300" r="98" fill="#d8eee9" opacity=".55"/>
+  <rect width="400" height="340" fill="url(#dots)" opacity=".85"/>
+  <rect x="14" y="14" width="372" height="312" rx="23" fill="#ffffff" stroke="#d8e5f1" stroke-width="1.4"/>
+  <rect x="25" y="25" width="350" height="290" rx="17" fill="#fbfdff" stroke="rgba(91,141,239,0.22)" stroke-width="1"/>
+  <rect x="25" y="25" width="350" height="290" rx="17" fill="url(#organ)"/>
+
+  <g opacity=".55">
+    <path d="M36 77 C72 54 96 74 122 56" fill="none" stroke="rgba(91,141,239,0.55)" stroke-width="2"/>
+    <circle cx="363" cy="92" r="5" fill="#d9ac4d" opacity=".7"/>
+    <circle cx="357" cy="277" r="4" fill="#3f9f96" opacity=".55"/>
+  </g>
+
+  <text x="38" y="50" font-size="11" font-weight="600" fill="#5d7890" letter-spacing="1.4">病理生理学</text>
+  <text x="362" y="50" font-size="10" fill="#5d7890" text-anchor="end"></text>
+  <text x="362" y="292" font-size="10" fill="#5d7890" text-anchor="end">NO.097</text>
+
+  
+    <g>
+      <path d="M250 102 C210 94 162 122 148 168 C132 218 168 264 214 276 C242 270 246 240 234 214 C220 188 226 156 250 142 C272 130 286 122 282 108Z" fill="#e8b4aa" stroke="#5d7890" stroke-width="2"/>
+      <path d="M200 122 C172 152 174 202 202 226 C218 208 216 160 200 122Z" fill="#fbf1d4" opacity=".55"/>
+      <circle cx="220.5518547394313" cy="233.93065189942718" r="2.3871836194302887" fill="#7e67ad" opacity="0.7"/><circle cx="209.0916451131925" cy="234.4891451857984" r="4.571606102632359" fill="#7e67ad" opacity="0.7"/><circle cx="222.83681490877643" cy="141.6481096157804" r="4.66780043952167" fill="#7e67ad" opacity="0.7"/><circle cx="174.5178304584697" cy="208.04479553829879" r="3.1163056020159274" fill="#7e67ad" opacity="0.7"/><circle cx="160.06021383404732" cy="187.20099496189505" r="4.6319811914581805" fill="#7e67ad" opacity="0.7"/><circle cx="195.3035410651937" cy="206.51580359321088" r="2.761617992538959" fill="#7e67ad" opacity="0.7"/><circle cx="165.25167016033083" cy="147.02690684702247" r="3.6136306163389236" fill="#7e67ad" opacity="0.7"/><circle cx="192.23169302288443" cy="201.8471849244088" r="4.909819862339646" fill="#7e67ad" opacity="0.7"/><circle cx="212.3992948322557" cy="152.04926618374884" r="4.924553742166609" fill="#7e67ad" opacity="0.7"/><circle cx="167.07925261650234" cy="156.22131820768118" r="2.954122247174382" fill="#7e67ad" opacity="0.7"/><circle cx="203.89981937315315" cy="153.80772835109383" r="3.880431731697172" fill="#7e67ad" opacity="0.7"/><circle cx="216.9436475862749" cy="145.15251467004418" r="2.8448687891941518" fill="#7e67ad" opacity="0.7"/><circle cx="225.043740733061" cy="162.54353465978056" r="3.3298338553868234" fill="#7e67ad" opacity="0.7"/><circle cx="182.92106752237305" cy="232.53053134307265" r="4.105752034112811" fill="#7e67ad" opacity="0.7"/><circle cx="170.25181638263166" cy="224.87752836663276" r="4.732803647173569" fill="#7e67ad" opacity="0.7"/><circle cx="201.1078513409011" cy="186.44324611872435" r="4.668205800233409" fill="#7e67ad" opacity="0.7"/><circle cx="196.7951369350776" cy="227.07267816644162" r="3.807510126847774" fill="#7e67ad" opacity="0.7"/><circle cx="204.2115196045488" cy="213.46924769226462" r="2.6516891354694963" fill="#7e67ad" opacity="0.7"/>
+      <text x="292" y="248" font-size="11" fill="#7e67ad" text-anchor="middle">毒素潴留</text>
+    </g>
+  
+  <g>
+    <rect x="34" y="298" width="332" height="28" rx="14" fill="#ffffff" stroke="#d8e5f1" stroke-width="1.2"/>
+    <circle cx="55" cy="312" r="4" fill="#3f9f96"/>
+    <text x="68" y="317" font-size="16" font-weight="600" fill="#15344f">毒素潴留</text>
+    <circle cx="209" cy="312" r="2.6" fill="#a9c2d8"/>
+    <text x="222" y="317" font-size="16" font-weight="600" fill="#5d7890">自体中毒</text>
+  </g>
+</svg>

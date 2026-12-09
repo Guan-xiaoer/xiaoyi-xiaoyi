@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" role="img" aria-label="等渗性脱水图解">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbfdff"/>
+      <stop offset="1" stop-color="#f1f8fd"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.3" fill="#a9c2d8" opacity=".42"/>
+    </pattern>
+    <linearGradient id="organ" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#f4b3a3" stop-opacity=".2"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="340" fill="url(#bg)"/>
+  <circle cx="340" cy="53" r="88" fill="rgba(91,141,239,0.12)"/>
+  <circle cx="54" cy="300" r="98" fill="#d8eee9" opacity=".55"/>
+  <rect width="400" height="340" fill="url(#dots)" opacity=".85"/>
+  <rect x="14" y="14" width="372" height="312" rx="23" fill="#ffffff" stroke="#d8e5f1" stroke-width="1.4"/>
+  <rect x="25" y="25" width="350" height="290" rx="17" fill="#fbfdff" stroke="rgba(91,141,239,0.22)" stroke-width="1"/>
+  <rect x="25" y="25" width="350" height="290" rx="17" fill="url(#organ)"/>
+
+  <g opacity=".55">
+    <path d="M36 77 C72 54 96 74 122 56" fill="none" stroke="rgba(91,141,239,0.55)" stroke-width="2"/>
+    <circle cx="363" cy="92" r="5" fill="#d9ac4d" opacity=".7"/>
+    <circle cx="357" cy="277" r="4" fill="#3f9f96" opacity=".55"/>
+  </g>
+
+  <text x="38" y="50" font-size="11" font-weight="600" fill="#5d7890" letter-spacing="1.4">病理生理学</text>
+  <text x="362" y="50" font-size="10" fill="#5d7890" text-anchor="end"></text>
+  <text x="362" y="292" font-size="10" fill="#5d7890" text-anchor="end">NO.019</text>
+
+  
+    <g>
+      <path d="M70 154 C100 128 138 170 168 148 C198 126 236 166 264 148 C290 130 318 146 334 164" fill="none" stroke="#a9c2d8" stroke-width="2" stroke-dasharray="7 5"/>
+      <ellipse cx="202" cy="186" rx="64" ry="54" fill="#fae1dc" stroke="#5d7890" stroke-width="2"/>
+      <ellipse cx="202" cy="186" rx="40" ry="33" fill="#f6c9c6" opacity=".5"/>
+      <circle cx="243.85399057623" cy="139.25777059141546" r="3.9656365090049803" fill="#3f9f96" opacity="0.55"/><circle cx="186.92106638429686" cy="218.85485297627747" r="2.6832662392407656" fill="#3f9f96" opacity="0.55"/><circle cx="212.31223443662748" cy="198.8015914252028" r="2.5928996831644326" fill="#3f9f96" opacity="0.55"/><circle cx="209.38732671365142" cy="215.55455464217812" r="2.924016244476661" fill="#3f9f96" opacity="0.55"/><circle cx="145.39443461690098" cy="179.31272676121444" r="4.961207518121228" fill="#3f9f96" opacity="0.55"/><circle cx="203.45909333787858" cy="157.08943257667124" r="3.0670487233437598" fill="#3f9f96" opacity="0.55"/><circle cx="225.81528097297996" cy="231.18755697878078" r="2.910460128216073" fill="#3f9f96" opacity="0.55"/><circle cx="154.19158551190048" cy="156.79545994708315" r="4.871075565926731" fill="#3f9f96" opacity="0.55"/><circle cx="206.74065008107573" cy="188.41642493614927" r="2.9612822411581874" fill="#3f9f96" opacity="0.55"/><circle cx="216.0388141637668" cy="210.12674811016768" r="5.252982494421303" fill="#3f9f96" opacity="0.55"/>
+      
+      
+      <text x="202" y="288" font-size="13" fill="#4d83bf" text-anchor="middle">水钠等比丢失</text>
+    </g>
+  
+  <g>
+    <rect x="34" y="298" width="332" height="28" rx="14" fill="#ffffff" stroke="#d8e5f1" stroke-width="1.2"/>
+    <circle cx="55" cy="312" r="4" fill="#3f9f96"/>
+    <text x="68" y="317" font-size="16" font-weight="600" fill="#15344f">水钠等比</text>
+    <circle cx="209" cy="312" r="2.6" fill="#a9c2d8"/>
+    <text x="222" y="317" font-size="16" font-weight="600" fill="#5d7890">血容量↓</text>
+  </g>
+</svg>

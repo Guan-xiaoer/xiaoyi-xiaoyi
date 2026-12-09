@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" role="img" aria-label="肉芽肿图解">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbfdff"/>
+      <stop offset="1" stop-color="#f1f8fd"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.3" fill="#a9c2d8" opacity=".42"/>
+    </pattern>
+    <linearGradient id="organ" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#f4b3a3" stop-opacity=".2"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="340" fill="url(#bg)"/>
+  <circle cx="340" cy="53" r="88" fill="rgba(138,123,240,0.12)"/>
+  <circle cx="54" cy="300" r="98" fill="#d8eee9" opacity=".55"/>
+  <rect width="400" height="340" fill="url(#dots)" opacity=".85"/>
+  <rect x="14" y="14" width="372" height="312" rx="23" fill="#ffffff" stroke="#d8e5f1" stroke-width="1.4"/>
+  <rect x="25" y="25" width="350" height="290" rx="17" fill="#fbfdff" stroke="rgba(138,123,240,0.22)" stroke-width="1"/>
+  <rect x="25" y="25" width="350" height="290" rx="17" fill="url(#organ)"/>
+
+  <g opacity=".55">
+    <path d="M36 77 C72 54 96 74 122 56" fill="none" stroke="rgba(138,123,240,0.55)" stroke-width="2"/>
+    <circle cx="363" cy="92" r="5" fill="#d9ac4d" opacity=".7"/>
+    <circle cx="357" cy="277" r="4" fill="#3f9f96" opacity=".55"/>
+  </g>
+
+  <text x="38" y="50" font-size="11" font-weight="600" fill="#5d7890" letter-spacing="1.4">病理学</text>
+  <text x="362" y="50" font-size="10" fill="#5d7890" text-anchor="end">第四章</text>
+  <text x="362" y="292" font-size="10" fill="#5d7890" text-anchor="end">NO.133</text>
+
+  
+    <g>
+      
+  <path d="M54 180 C120 142 164 220 218 194 C268 170 308 144 350 166" fill="none" stroke="#a9c2d8" stroke-width="53" stroke-linecap="round" opacity=".55"/>
+  <path d="M54 180 C120 142 164 220 218 194 C268 170 308 144 350 166" fill="none" stroke="#f6c9c6" stroke-width="48" stroke-linecap="round"/>
+  <path d="M54 180 C120 142 164 220 218 194 C268 170 308 144 350 166" fill="none" stroke="#fff6f4" stroke-width="40" stroke-linecap="round"/>
+
+      
+      <circle cx="206" cy="186" r="56" fill="#fae1dc" stroke="#5d7890" stroke-width="1.8"/>
+      
+  <g transform="translate(249 186) rotate(0)">
+    <ellipse rx="11" ry="10" fill="#fae1dc" stroke="#5d7890" stroke-width="1.8"/>
+    <ellipse cx="1.76" cy="-1" rx="3.52" ry="3" fill="#7e67ad" opacity=".62"/>
+    
+  </g>
+  <g transform="translate(244.74166131980402 204.657000782055) rotate(25.714285714285715)">
+    <ellipse rx="11" ry="10" fill="#e7ddf3" stroke="#5d7890" stroke-width="1.8"/>
+    <ellipse cx="1.76" cy="-1" rx="3.52" ry="3" fill="#7e67ad" opacity=".62"/>
+    
+  </g>
+  <g transform="translate(232.81006147992554 219.61875374612526) rotate(51.42857142857143)">
+    <ellipse rx="11" ry="10" fill="#e7ddf3" stroke="#5d7890" stroke-width="1.8"/>
+    <ellipse cx="1.76" cy="-1" rx="3.52" ry="3" fill="#7e67ad" opacity=".62"/>
+    
+  </g>
+  <g transform="translate(215.5684001601215 227.92190022381843) rotate(77.14285714285715)">
+    <ellipse rx="11" ry="10" fill="#fae1dc" stroke="#5d7890" stroke-width="1.8"/>
+    <ellipse cx="1.76" cy="-1" rx="3.52" ry="3" fill="#7e67ad" opacity=".62"/>
+    
+  </g>
+  <g transform="translate(196.4315998398785 227.92190022381843) rotate(102.85714285714286)">
+    <ellipse rx="11" ry="10" fill="#e7ddf3" stroke="#5d7890" stroke-width="1.8"/>
+    <ellipse cx="1.76" cy="-1" rx="3.52" ry="3" fill="#7e67ad" opacity=".62"/>
+    
+  </g>
+  <g transform="translate(179.18993852007446 219.6187537461253) rotate(128.57142857142856)">
+    <ellipse rx="11" ry="10" fill="#e7ddf3" stroke="#5d7890" stroke-width="1.8"/>
+    <ellipse cx="1.76" cy="-1" rx="3.52" ry="3" fill="#7e67ad" opacity=".62"/>
+    
+  </g>
+  <g transform="translate(167.25833868019598 204.657000782055) rotate(154.2857142857143)">
+    <ellipse rx="11" ry="10" fill="#fae1dc" stroke="#5d7890" stroke-width="1.8"/>
+    <ellipse cx="1.76" cy="-1" rx="3.52" ry="3" fill="#7e67ad" opacity=".62"/>
+    
+  </g>
+  <g transform="translate(163 186) rotate(180)">
+    <ellipse rx="11" ry="10" fill="#e7ddf3" stroke="#5d7890" stroke-width="1.8"/>
+    <ellipse cx="1.76" cy="-1" rx="3.52" ry="3" fill="#7e67ad" opacity=".62"/>
+    
+  </g>
+  <g transform="translate(167.25833868019598 167.34299921794502) rotate(205.71428571428572)">
+    <ellipse rx="11" ry="10" fill="#e7ddf3" stroke="#5d7890" stroke-width="1.8"/>
+    <ellipse cx="1.76" cy="-1" rx="3.52" ry="3" fill="#7e67ad" opacity=".62"/>
+    
+  </g>
+  <g transform="translate(179.18993852007446 152.38124625387474) rotate(231.42857142857142)">
+    <ellipse rx="11" ry="10" fill="#fae1dc" stroke="#5d7890" stroke-width="1.8"/>
+    <ellipse cx="1.76" cy="-1" rx="3.52" ry="3" fill="#7e67ad" opacity=".62"/>
+    
+  </g>
+  <g transform="translate(196.43159983987846 144.07809977618157) rotate(257.1428571428571)">
+    <ellipse rx="11" ry="10" fill="#e7ddf3" stroke="#5d7890" stroke-width="1.8"/>
+    <ellipse cx="1.76" cy="-1" rx="3.52" ry="3" fill="#7e67ad" opacity=".62"/>
+    
+  </g>
+  <g transform="translate(215.5684001601215 144.07809977618157) rotate(282.85714285714283)">
+    <ellipse rx="11" ry="10" fill="#e7ddf3" stroke="#5d7890" stroke-width="1.8"/>
+    <ellipse cx="1.76" cy="-1" rx="3.52" ry="3" fill="#7e67ad" opacity=".62"/>
+    
+  </g>
+  <g transform="translate(232.81006147992554 152.3812462538747) rotate(308.5714285714286)">
+    <ellipse rx="11" ry="10" fill="#fae1dc" stroke="#5d7890" stroke-width="1.8"/>
+    <ellipse cx="1.76" cy="-1" rx="3.52" ry="3" fill="#7e67ad" opacity=".62"/>
+    
+  </g>
+  <g transform="translate(244.74166131980402 167.342999217945) rotate(334.2857142857143)">
+    <ellipse rx="11" ry="10" fill="#e7ddf3" stroke="#5d7890" stroke-width="1.8"/>
+    <ellipse cx="1.76" cy="-1" rx="3.52" ry="3" fill="#7e67ad" opacity=".62"/>
+    
+  </g>
+      
+  <g transform="translate(206 186) rotate(0)">
+    <ellipse rx="21" ry="19" fill="#f4b3a3" stroke="#5d7890" stroke-width="1.8"/>
+    <ellipse cx="3.36" cy="-1.9000000000000001" rx="6.72" ry="5.7" fill="#7e67ad" opacity=".62"/>
+    
+  </g>
+      <text x="286" y="244" font-size="13" fill="#5d7890" text-anchor="middle">巨噬细胞环绕</text>
+      
+  <circle cx="220" cy="176" r="4.5" fill="#d95353"/>
+  <circle cx="220" cy="176" r="8" fill="none" stroke="#d95353" stroke-width="1.2" opacity=".45"/>
+    </g>
+  
+  <g>
+    <rect x="34" y="298" width="332" height="28" rx="14" fill="#ffffff" stroke="#d8e5f1" stroke-width="1.2"/>
+    <circle cx="55" cy="312" r="4" fill="#3f9f96"/>
+    <text x="68" y="317" font-size="16" font-weight="600" fill="#15344f">巨噬细胞聚集</text>
+    <circle cx="209" cy="312" r="2.6" fill="#a9c2d8"/>
+    <text x="222" y="317" font-size="16" font-weight="600" fill="#5d7890">肉芽肿</text>
+  </g>
+</svg>

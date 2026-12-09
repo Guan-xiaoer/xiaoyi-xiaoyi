@@ -1,0 +1,263 @@
+/* ============================================================
+ * PetFloat.module.css —— 全局悬浮小医小医
+ * 立绘由 Vite import src/assets/pet/base.png 生成带 hash 的 URL。
+ * ============================================================ */
+
+.root {
+  position: fixed;
+  z-index: 110;
+  width: 96px;
+  height: 172px;
+  user-select: none;
+  -webkit-user-select: none;
+  filter: drop-shadow(0 5px 9px rgba(28, 52, 76, 0.13));
+}
+
+.rootCollapsed {
+  width: 46px;
+  height: 46px;
+}
+
+.expanded {
+  position: relative;
+  width: 96px;
+  height: 172px;
+}
+
+.petButton {
+  position: absolute;
+  left: 4px;
+  top: 0;
+  width: 88px;
+  height: 154px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: grab;
+  touch-action: none;
+}
+
+.petButton:active {
+  cursor: grabbing;
+}
+
+.dragging .petButton {
+  cursor: grabbing;
+}
+
+.petStage {
+  width: 100%;
+  height: 100%;
+}
+
+/* 立绘本体：和图片原始比例一致，contain 不裁切 */
+.petFigure {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-origin: 50% 100%;
+}
+
+.petImage {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: bottom center;
+  filter: drop-shadow(0 5px 8px rgba(33, 58, 84, 0.16));
+  pointer-events: none;
+  -webkit-user-drag: none;
+}
+
+.petFallback {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  transform: translate(-50%, -50%);
+  border: 1px solid #cfe2f5;
+  border-radius: 50%;
+  background: linear-gradient(150deg, #ffffff, #e8f3ff);
+  color: #4a90d9;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.shadow {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  z-index: 1;
+  width: 54px;
+  height: 9px;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  background: radial-gradient(ellipse at center, rgba(34, 58, 80, 0.2), transparent 72%);
+  filter: blur(1px);
+  pointer-events: none;
+}
+
+.foldBtn {
+  position: absolute;
+  right: 0;
+  top: 0;
+  z-index: 5;
+  display: grid;
+  place-items: center;
+  width: 21px;
+  height: 21px;
+  border: 1px solid #dce5ee;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.96);
+  color: #718297;
+  font-size: 15px;
+  line-height: 1;
+  box-shadow: 0 2px 6px rgba(24, 39, 56, 0.1);
+}
+
+.dragHint {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 96px;
+  color: #8190a1;
+  font-size: 8px;
+  line-height: 1.2;
+  text-align: center;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+/* ---------- 对话气泡 ---------- */
+
+.bubble {
+  position: absolute;
+  right: 4px;
+  bottom: calc(100% + 7px);
+  z-index: 8;
+  width: 184px;
+  padding: 10px 26px 10px 11px;
+  border: 1px solid #dce6f0;
+  border-radius: 12px 12px 3px 12px;
+  background: rgba(255, 255, 255, 0.98);
+  box-shadow: var(--shadow-float);
+  color: var(--color-text);
+  font-size: 11px;
+  line-height: 1.55;
+  animation: bubbleIn 0.18s ease-out;
+}
+
+.bubble::after {
+  content: '';
+  position: absolute;
+  right: 10px;
+  bottom: -6px;
+  width: 11px;
+  height: 11px;
+  border-right: 1px solid #dce6f0;
+  border-bottom: 1px solid #dce6f0;
+  background: #fff;
+  transform: rotate(45deg);
+}
+
+.bubbleSad {
+  border-color: #dbe4ee;
+  background: #fafcff;
+  box-shadow: 0 6px 18px rgba(60, 84, 110, 0.14);
+}
+
+.bubbleHappy {
+  border-color: #cfe4d6;
+  background: #fbfffc;
+}
+
+.bubble button {
+  position: absolute;
+  right: 5px;
+  top: 3px;
+  width: 22px;
+  height: 22px;
+  color: #93a0ae;
+  font-size: 17px;
+  line-height: 1;
+}
+
+/* ---------- 折叠态头像 ---------- */
+
+.collapsedBtn {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  padding: 0;
+  overflow: hidden;
+  border: 2px solid rgba(255, 255, 255, 0.95);
+  border-radius: 15px;
+  background: #f2f8ff;
+  box-shadow: 0 5px 15px rgba(74, 144, 217, 0.24);
+  cursor: grab;
+  touch-action: none;
+}
+
+.avatar {
+  display: block;
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  object-fit: cover;
+  object-position: 50% 18%;
+  pointer-events: none;
+  -webkit-user-drag: none;
+}
+
+.avatarFallback {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #eaf4ff;
+  color: #4a90d9;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.collapsedBtn:active,
+.dragging .collapsedBtn {
+  cursor: grabbing;
+}
+
+@keyframes bubbleIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (max-width: 420px) {
+  .bubble {
+    width: 166px;
+    font-size: 10px;
+  }
+
+  .dragHint {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bubble {
+    animation-duration: 0.01ms;
+  }
+}

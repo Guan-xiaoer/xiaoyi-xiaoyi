@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "starsPerLevel": 5,
+  "starRatio": 0.2,
+  "note": "requiredExp = 升到下一级所需的本级增量经验；Lv1~Lv7 累计 260000 满级，Lv8 起进入无尽段",
+  "levels": [
+    { "level": 1, "title": "医学生·入门", "requiredExp": 3000 },
+    { "level": 2, "title": "医学生·见习", "requiredExp": 8500 },
+    { "level": 3, "title": "实习医生", "requiredExp": 18500 },
+    { "level": 4, "title": "住院医师", "requiredExp": 33000 },
+    { "level": 5, "title": "总住院医师", "requiredExp": 50000 },
+    { "level": 6, "title": "主治医师", "requiredExp": 65000 },
+    { "level": 7, "title": "副主任医师", "requiredExp": 82000 }
+  ],
+  "endless": {
+    "level": 8,
+    "title": "主任医师",
+    "requiredExp": 120000,
+    "note": "无尽星级：每 120000 经验升一级，职称恒为主任医师，每级内 5 颗星"
+  },
+  "milestone": {
+    "fullLevelExp": 260000,
+    "note": "Lv1(3000)+Lv2(8500)+Lv3(18500)+Lv4(33000)+Lv5(50000)+Lv6(65000)+Lv7(82000) = 260000"
+  }
+}

@@ -1,0 +1,132 @@
+/* 卡片正面：点亮后整张展示 3:4 完整卡面，未点亮保留锁卡 */
+
+.front {
+  position: relative;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #ffffff;
+  border: 1px solid var(--color-border);
+}
+
+/* 完整卡面铺满，不再叠加名称、稀有度和章节 */
+.full {
+  border: none;
+  background: #f4f9fd;
+}
+
+.fullImg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* 未点亮：灰色斜纹 + 问号 + 锁标 */
+.unlit .lockArt {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 0;
+  display: grid;
+  place-items: center;
+  background-image: repeating-linear-gradient(
+    135deg,
+    #e6ebf2 0,
+    #e6ebf2 6px,
+    #dde4ee 6px,
+    #dde4ee 12px
+  );
+}
+
+.lockGlyph {
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1;
+  color: #b9c4d2;
+}
+
+.lockIcon {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  padding: 2px 6px;
+  border: 1px solid #d3dce7;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.72);
+  font-size: 8px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.08em;
+  color: #9aa7b7;
+}
+
+.lockInfo {
+  flex: 0 0 auto;
+  padding: 7px 8px 8px;
+  border-top: 1px solid #eef2f7;
+  background: #ffffff;
+  text-align: left;
+}
+
+.lockName {
+  font-size: 11.5px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: #9aa7b7;
+}
+
+.lockMeta {
+  margin-top: 1px;
+  overflow: hidden;
+  font-size: 9px;
+  line-height: 1.35;
+  color: #aab5c3;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+/* 图片缺失时的兜底卡 */
+.fallbackArt {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(150deg, var(--accent, #4a90d9) 0%, #eef4fb 100%);
+}
+
+.fallbackGlyph {
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1;
+  color: rgba(255, 255, 255, 0.96);
+  text-shadow: 0 2px 10px rgba(16, 27, 40, 0.3);
+}
+
+.fallbackInfo {
+  flex: 0 0 auto;
+  padding: 6px 8px 7px;
+  border-top: 1px solid #eef2f7;
+  background: #ffffff;
+}
+
+.fallbackName {
+  overflow: hidden;
+  font-size: 11.5px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--color-text);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.fallbackMeta {
+  margin-top: 1px;
+  overflow: hidden;
+  font-size: 9px;
+  line-height: 1.35;
+  color: var(--color-text-muted);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}

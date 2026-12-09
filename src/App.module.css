@@ -1,0 +1,27 @@
+/* 应用外壳布局 */
+
+.shell {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: var(--color-bg);
+}
+
+.main {
+  width: 100%;
+  max-width: var(--content-max);
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  /* 底部留白 = TabBar 高度 + 安全区 + 20，滚动到底不遮挡 */
+  padding-bottom: calc(var(--tabbar-height) + var(--safe-bottom) + 20px);
+}
+
+/* 宽屏（≥1024）两侧留白由 max-width + margin auto 生效，额外加一点呼吸感 */
+@media (min-width: 1024px) {
+  .main {
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+}

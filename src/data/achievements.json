@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "note": "30 条成就，每条赠送 1 张成就卡（rewardCardIds）。achievementId 与 card.unlockAchievement 一一对应。",
+  "achievements": [
+    { "achievementId": "pharm_first_50", "name": "药理·开篇", "desc": "药理学累计做题 50 题", "condition": { "type": "subjectAnswered", "subject": "药理学", "value": 50 }, "rewardCardIds": ["ach-pharm-01"] },
+    { "achievementId": "pharm_first_150", "name": "药理·百题", "desc": "药理学累计做题 150 题", "condition": { "type": "subjectAnswered", "subject": "药理学", "value": 150 }, "rewardCardIds": ["ach-pharm-02"] },
+    { "achievementId": "pharm_acc_80", "name": "药理·精准", "desc": "药理学正确率达到 80%", "condition": { "type": "subjectAccuracy", "subject": "药理学", "value": 0.8 }, "rewardCardIds": ["ach-pharm-03"] },
+    { "achievementId": "pharm_chapter_1", "name": "药理·首通", "desc": "首次通关任意章节", "condition": { "type": "chapterCleared", "value": 1 }, "rewardCardIds": ["ach-pharm-04"] },
+    { "achievementId": "pharm_chapter_5", "name": "药理·五章", "desc": "累计通关 5 个章节", "condition": { "type": "chapterCleared", "value": 5 }, "rewardCardIds": ["ach-pharm-05"] },
+    { "achievementId": "pharm_lit_10", "name": "药理·图鉴十", "desc": "累计点亮 10 张知识卡", "condition": { "type": "litCards", "value": 10 }, "rewardCardIds": ["ach-pharm-06"] },
+    { "achievementId": "pharm_lit_30", "name": "药理·图鉴卅", "desc": "累计点亮 30 张知识卡", "condition": { "type": "litCards", "value": 30 }, "rewardCardIds": ["ach-pharm-07"] },
+    { "achievementId": "pharm_streak_7", "name": "药理·七日", "desc": "连续打卡 7 天", "condition": { "type": "streak", "value": 7 }, "rewardCardIds": ["ach-pharm-08"] },
+    { "achievementId": "pharm_coins_10k", "name": "药理·千金", "desc": "累计持有 10000 金币", "condition": { "type": "coins", "value": 10000 }, "rewardCardIds": ["ach-pharm-09"] },
+    { "achievementId": "pharm_lv_2", "name": "药理·见习", "desc": "达到 Lv2 医学生·见习", "condition": { "type": "level", "value": 2 }, "rewardCardIds": ["ach-pharm-10"] },
+    { "achievementId": "pharm_lv_3", "name": "药理·实习", "desc": "达到 Lv3 实习医生", "condition": { "type": "level", "value": 3 }, "rewardCardIds": ["ach-pharm-11"] },
+    { "achievementId": "pharm_lv_4", "name": "药理·住院", "desc": "达到 Lv4 住院医师", "condition": { "type": "level", "value": 4 }, "rewardCardIds": ["ach-pharm-12"] },
+    { "achievementId": "pharm_lv_6", "name": "药理·主治", "desc": "达到 Lv6 主治医师", "condition": { "type": "level", "value": 6 }, "rewardCardIds": ["ach-pharm-13"] },
+    { "achievementId": "pharm_total_1000", "name": "药理·千题", "desc": "全科累计做题 1000 题", "condition": { "type": "totalAnswered", "value": 1000 }, "rewardCardIds": ["ach-pharm-14"] },
+    { "achievementId": "pharm_lit_90", "name": "药理·半壁图鉴", "desc": "累计点亮 90 张知识卡", "condition": { "type": "litCards", "value": 90 }, "rewardCardIds": ["ach-pharm-15"] },
+
+    { "achievementId": "path_first_50", "name": "病理·开篇", "desc": "病理学累计做题 50 题", "condition": { "type": "subjectAnswered", "subject": "病理学", "value": 50 }, "rewardCardIds": ["ach-path-01"] },
+    { "achievementId": "path_first_150", "name": "病理·百题", "desc": "病理学累计做题 150 题", "condition": { "type": "subjectAnswered", "subject": "病理学", "value": 150 }, "rewardCardIds": ["ach-path-02"] },
+    { "achievementId": "path_acc_80", "name": "病理·精准", "desc": "病理学正确率达到 80%", "condition": { "type": "subjectAccuracy", "subject": "病理学", "value": 0.8 }, "rewardCardIds": ["ach-path-03"] },
+    { "achievementId": "path_chapter_1", "name": "病理·首通", "desc": "首次通关任意章节（早期里程碑）", "condition": { "type": "chapterCleared", "value": 1 }, "rewardCardIds": ["ach-path-04"] },
+    { "achievementId": "path_chapter_5", "name": "病理·五章", "desc": "累计通关 5 个章节", "condition": { "type": "chapterCleared", "value": 5 }, "rewardCardIds": ["ach-path-05"] },
+    { "achievementId": "path_lit_20", "name": "病理·图鉴廿", "desc": "累计点亮 20 张知识卡", "condition": { "type": "litCards", "value": 20 }, "rewardCardIds": ["ach-path-06"] },
+    { "achievementId": "path_lit_50", "name": "病理·图鉴五十", "desc": "累计点亮 50 张知识卡", "condition": { "type": "litCards", "value": 50 }, "rewardCardIds": ["ach-path-07"] },
+    { "achievementId": "path_streak_14", "name": "病理·半月", "desc": "连续打卡 14 天", "condition": { "type": "streak", "value": 14 }, "rewardCardIds": ["ach-path-08"] },
+    { "achievementId": "path_coins_20k", "name": "病理·万金", "desc": "累计持有 20000 金币", "condition": { "type": "coins", "value": 20000 }, "rewardCardIds": ["ach-path-09"] },
+    { "achievementId": "path_lv_7", "name": "病理·副主任", "desc": "达到 Lv7 副主任医师", "condition": { "type": "level", "value": 7 }, "rewardCardIds": ["ach-path-10"] },
+    { "achievementId": "path_lv_8", "name": "病理·主任", "desc": "达到 Lv8 主任医师", "condition": { "type": "level", "value": 8 }, "rewardCardIds": ["ach-path-11"] },
+    { "achievementId": "path_total_2000", "name": "病理·两千题", "desc": "全科累计做题 2000 题", "condition": { "type": "totalAnswered", "value": 2000 }, "rewardCardIds": ["ach-path-12"] },
+    { "achievementId": "path_lit_180", "name": "病理·全图鉴", "desc": "点亮全部 180 张常规图鉴卡", "condition": { "type": "litCards", "value": 180 }, "rewardCardIds": ["ach-path-13"] },
+    { "achievementId": "path_acc_95", "name": "病理·满分", "desc": "病理学正确率达到 95%", "condition": { "type": "subjectAccuracy", "subject": "病理学", "value": 0.95 }, "rewardCardIds": ["ach-path-14"] },
+    { "achievementId": "path_chapter_all", "name": "病理·全章通", "desc": "病理学全部章节通关", "condition": { "type": "subjectAllChapters", "subject": "病理学", "value": 0 }, "rewardCardIds": ["path-tumor-atypia"] }
+  ]
+}

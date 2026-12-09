@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" role="img" aria-label="葡萄胎图解">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbfdff"/>
+      <stop offset="1" stop-color="#f1f8fd"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.3" fill="#a9c2d8" opacity=".42"/>
+    </pattern>
+    <linearGradient id="organ" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#f4b3a3" stop-opacity=".2"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="340" fill="url(#bg)"/>
+  <circle cx="340" cy="53" r="88" fill="rgba(226,177,76,0.12)"/>
+  <circle cx="54" cy="300" r="98" fill="#d8eee9" opacity=".55"/>
+  <rect width="400" height="340" fill="url(#dots)" opacity=".85"/>
+  <rect x="14" y="14" width="372" height="312" rx="23" fill="#ffffff" stroke="#d8e5f1" stroke-width="1.4"/>
+  <rect x="25" y="25" width="350" height="290" rx="17" fill="#fbfdff" stroke="rgba(226,177,76,0.22)" stroke-width="1"/>
+  <rect x="25" y="25" width="350" height="290" rx="17" fill="url(#organ)"/>
+
+  <g opacity=".55">
+    <path d="M36 77 C72 54 96 74 122 56" fill="none" stroke="rgba(226,177,76,0.55)" stroke-width="2"/>
+    <circle cx="363" cy="92" r="5" fill="#d9ac4d" opacity=".7"/>
+    <circle cx="357" cy="277" r="4" fill="#3f9f96" opacity=".55"/>
+  </g>
+
+  <text x="38" y="50" font-size="11" font-weight="600" fill="#5d7890" letter-spacing="1.4">病理学</text>
+  <text x="362" y="50" font-size="10" fill="#5d7890" text-anchor="end">第十四章</text>
+  <text x="362" y="292" font-size="10" fill="#5d7890" text-anchor="end">NO.181</text>
+
+  
+    <g>
+      <path d="M96 146 C82 132 86 116 98 104 M98 104 L92 94 M98 104 L106 92 M96 146 L88 154 M96 146 L104 156" fill="none" stroke="#ee8c76" stroke-width="2" opacity=".7"/>
+      <path d="M304 146 C318 132 314 116 302 104 M302 104 L308 94 M302 104 L294 92 M304 146 L312 154 M304 146 L296 156" fill="none" stroke="#ee8c76" stroke-width="2" opacity=".7"/>
+      <path d="M154 122 C176 104 224 104 246 122 C260 150 246 184 220 202 L220 220 L180 220 L180 202 C154 184 140 150 154 122Z" fill="#f2c8c4" stroke="#5d7890" stroke-width="2"/>
+      <path d="M160 126 C128 110 104 122 96 146 M240 126 C272 110 296 122 304 146" fill="none" stroke="#3f9f96" stroke-width="4" opacity=".55"/>
+      <path d="M182 202 L180 246 L220 246 L218 202" fill="none" stroke="#f6c9c6" stroke-width="8" opacity=".55"/>
+      <circle cx="230.49935854552314" cy="136.79666091362014" r="12.303557979408652" fill="#e7ddf3" stroke="#7e67ad" stroke-width="1.4"/><circle cx="209.66911439970136" cy="148.05787426792085" r="10.52406155737117" fill="#e7ddf3" stroke="#7e67ad" stroke-width="1.4"/><circle cx="174.85039390996099" cy="161.37753863679245" r="7.7026122426614165" fill="#e7ddf3" stroke="#7e67ad" stroke-width="1.4"/><circle cx="224.60647751018405" cy="147.6243764553219" r="11.70300058228895" fill="#e7ddf3" stroke="#7e67ad" stroke-width="1.4"/><circle cx="215.80212867679074" cy="159.50294136535376" r="12.113172794226557" fill="#e7ddf3" stroke="#7e67ad" stroke-width="1.4"/><circle cx="228.78277130890638" cy="156.5982081484981" r="11.369006590452045" fill="#e7ddf3" stroke="#7e67ad" stroke-width="1.4"/><circle cx="178.7096665338613" cy="161.71248632576317" r="10.645604206249118" fill="#e7ddf3" stroke="#7e67ad" stroke-width="1.4"/><circle cx="229.13433880032972" cy="150.03624879242852" r="12.192431003320962" fill="#e7ddf3" stroke="#7e67ad" stroke-width="1.4"/><circle cx="223.7690687905997" cy="139.51109892176464" r="8.820968789514154" fill="#e7ddf3" stroke="#7e67ad" stroke-width="1.4"/><circle cx="187.84911430627108" cy="166.44925490161404" r="9.113219249527901" fill="#e7ddf3" stroke="#7e67ad" stroke-width="1.4"/><circle cx="214.61620059376583" cy="148.17274859221652" r="10.67254272243008" fill="#e7ddf3" stroke="#7e67ad" stroke-width="1.4"/><circle cx="222.79329708917066" cy="189.51400748128071" r="9.027643129229546" fill="#e7ddf3" stroke="#7e67ad" stroke-width="1.4"/>
+      <text x="200" y="278" font-size="11" fill="#5d7890" text-anchor="middle">子宫 / 宫颈</text>
+    </g>
+  
+  <g>
+    <rect x="34" y="298" width="332" height="28" rx="14" fill="#ffffff" stroke="#d8e5f1" stroke-width="1.2"/>
+    <circle cx="55" cy="312" r="4" fill="#3f9f96"/>
+    <text x="68" y="317" font-size="16" font-weight="600" fill="#15344f">绒毛水肿</text>
+    <circle cx="209" cy="312" r="2.6" fill="#a9c2d8"/>
+    <text x="222" y="317" font-size="16" font-weight="600" fill="#5d7890">葡萄串</text>
+  </g>
+</svg>

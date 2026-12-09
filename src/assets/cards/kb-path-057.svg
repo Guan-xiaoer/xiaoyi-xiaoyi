@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" role="img" aria-label="鼻咽癌图解">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbfdff"/>
+      <stop offset="1" stop-color="#f1f8fd"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.3" fill="#a9c2d8" opacity=".42"/>
+    </pattern>
+    <linearGradient id="organ" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#f4b3a3" stop-opacity=".2"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="340" fill="url(#bg)"/>
+  <circle cx="340" cy="53" r="88" fill="rgba(57,184,166,0.12)"/>
+  <circle cx="54" cy="300" r="98" fill="#d8eee9" opacity=".55"/>
+  <rect width="400" height="340" fill="url(#dots)" opacity=".85"/>
+  <rect x="14" y="14" width="372" height="312" rx="23" fill="#ffffff" stroke="#d8e5f1" stroke-width="1.4"/>
+  <rect x="25" y="25" width="350" height="290" rx="17" fill="#fbfdff" stroke="rgba(57,184,166,0.22)" stroke-width="1"/>
+  <rect x="25" y="25" width="350" height="290" rx="17" fill="url(#organ)"/>
+
+  <g opacity=".55">
+    <path d="M36 77 C72 54 96 74 122 56" fill="none" stroke="rgba(57,184,166,0.55)" stroke-width="2"/>
+    <circle cx="363" cy="92" r="5" fill="#d9ac4d" opacity=".7"/>
+    <circle cx="357" cy="277" r="4" fill="#3f9f96" opacity=".55"/>
+  </g>
+
+  <text x="38" y="50" font-size="11" font-weight="600" fill="#5d7890" letter-spacing="1.4">病理学</text>
+  <text x="362" y="50" font-size="10" fill="#5d7890" text-anchor="end">第十章</text>
+  <text x="362" y="292" font-size="10" fill="#5d7890" text-anchor="end">NO.157</text>
+
+  
+    <g>
+      <path d="M198 82 C262 80 306 118 304 172 C302 214 292 246 286 272 L252 272 C246 238 232 220 214 208 C190 224 154 232 130 226 C120 218 120 204 126 190 L108 176 C100 170 104 162 112 158 L122 144 C126 116 160 98 198 82Z" fill="#f4d9d4" stroke="#5d7890" stroke-width="2"/>
+      <path d="M198 82 C270 84 306 126 300 180 C296 218 286 248 280 266" fill="none" stroke="#7e67ad" stroke-width="2" opacity=".35"/>
+      <path d="M116 158 C142 148 172 152 196 164 L194 198 C168 202 140 196 124 186Z" fill="#dcebf8" stroke="#4d83bf" stroke-width="1.8" opacity=".75"/>
+      <path d="M196 162 C224 152 248 166 252 190 C254 210 242 226 224 226 L210 204 L194 198Z" fill="#d8eee9" stroke="#3f9f96" stroke-width="1.8" opacity=".75"/>
+      <path d="M126 166 C148 160 170 164 190 172" fill="none" stroke="#4d83bf" stroke-width="2" opacity=".45"/><path d="M126 176 C148 170 170 174 190 182" fill="none" stroke="#4d83bf" stroke-width="2" opacity=".45"/><path d="M126 186 C148 180 170 184 190 192" fill="none" stroke="#4d83bf" stroke-width="2" opacity=".45"/>
+      <circle cx="250.34963077580167" cy="193.8532902385092" r="8.550830838270485" fill="#7e67ad" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="250.34963077580167" cy="193.8532902385092" r="3.2493157185427846" fill="#7e67ad" opacity=".55"/><circle cx="237.4109979815481" cy="176.3716225944185" r="7.685041464865208" fill="#ee8c76" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="237.4109979815481" cy="176.3716225944185" r="2.9203157566487787" fill="#7e67ad" opacity=".55"/><circle cx="245.31502443199074" cy="202.95278651268285" r="7.750376601703465" fill="#d95353" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="245.31502443199074" cy="202.95278651268285" r="2.9451431086473168" fill="#7e67ad" opacity=".55"/><circle cx="232.55482591001075" cy="200.97228305854924" r="6.715838930569589" fill="#7e67ad" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="232.55482591001075" cy="200.97228305854924" r="2.552018793616444" fill="#7e67ad" opacity=".55"/><circle cx="230.20380891486752" cy="176.5945812278591" r="6.505831276066601" fill="#ee8c76" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="230.20380891486752" cy="176.5945812278591" r="2.4722158849053084" fill="#7e67ad" opacity=".55"/><circle cx="247.43935272077744" cy="179.3790464995506" r="8.151911610737443" fill="#d95353" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="247.43935272077744" cy="179.3790464995506" r="3.0977264120802284" fill="#7e67ad" opacity=".55"/><circle cx="255.59152870080564" cy="182.4758056412156" r="6.40492879319936" fill="#7e67ad" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="255.59152870080564" cy="182.4758056412156" r="2.433872941415757" fill="#7e67ad" opacity=".55"/><circle cx="257.74279645645294" cy="193.5089428867989" r="7.033869381062686" fill="#ee8c76" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="257.74279645645294" cy="193.5089428867989" r="2.672870364803821" fill="#7e67ad" opacity=".55"/><circle cx="229.76785184527742" cy="181.48167157359347" r="9.023758160881698" fill="#d95353" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="229.76785184527742" cy="181.48167157359347" r="3.4290281011350454" fill="#7e67ad" opacity=".55"/><circle cx="239.10935136035405" cy="200.2315044459386" r="7.206677442416549" fill="#7e67ad" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="239.10935136035405" cy="200.2315044459386" r="2.7385374281182884" fill="#7e67ad" opacity=".55"/><circle cx="263.50306633427556" cy="196.70327874146423" r="6.5290912026539445" fill="#ee8c76" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="263.50306633427556" cy="196.70327874146423" r="2.481054657008499" fill="#7e67ad" opacity=".55"/><circle cx="242.19181159329585" cy="181.63720250530727" r="9.00791965611279" fill="#d95353" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="242.19181159329585" cy="181.63720250530727" r="3.42300946932286" fill="#7e67ad" opacity=".55"/><circle cx="243.1126362424593" cy="174.75126740978263" r="6.1238316567614675" fill="#7e67ad" stroke="#ffffff" stroke-width="1.4"/>
+      <circle cx="243.1126362424593" cy="174.75126740978263" r="2.327056029569358" fill="#7e67ad" opacity=".55"/>
+      <path d="M264 166 C282 158 294 168 298 182" fill="none" stroke="#d95353" stroke-width="2" stroke-dasharray="5 4"/>
+      <text x="282" y="154" font-size="10" fill="#d95353" text-anchor="middle">鼻咽顶</text>
+      <text x="176" y="286" font-size="11" fill="#5d7890" text-anchor="middle">鼻腔 / 鼻咽</text>
+    </g>
+  
+  <g>
+    <rect x="34" y="298" width="332" height="28" rx="14" fill="#ffffff" stroke="#d8e5f1" stroke-width="1.2"/>
+    <circle cx="55" cy="312" r="4" fill="#3f9f96"/>
+    <text x="68" y="317" font-size="16" font-weight="600" fill="#15344f">鼻咽顶部</text>
+    <circle cx="209" cy="312" r="2.6" fill="#a9c2d8"/>
+    <text x="222" y="317" font-size="16" font-weight="600" fill="#5d7890">颅底侵犯</text>
+  </g>
+</svg>
