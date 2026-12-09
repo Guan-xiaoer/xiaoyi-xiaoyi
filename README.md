@@ -3,6 +3,13 @@
 面向医学生的刷题 App，把病理 / 病理生理学的题库做成「刷题养小人」：做题涨经验，经验换装备，
 装备给题目经验加成。React 18 + Vite + TypeScript 做界面，Capacitor 6 打包成 Android App。
 
+## 下载
+
+- Android：[medpet-v1.7.0-debug.apk](https://github.com/Guan-xiaoer/xiaoyi-xiaoyi/releases/download/v1.7.0/medpet-v1.7.0-debug.apk)（14.8 MB，Android 7.0+，debug 签名）
+- Windows：[MedPet-Windows-0.1.0.exe](https://github.com/Guan-xiaoer/xiaoyi-xiaoyi/releases/download/v1.7.0/MedPet-Windows-0.1.0.exe)（72.5 MB，免安装）
+
+历史版本与更新说明见 [Releases](https://github.com/Guan-xiaoer/xiaoyi-xiaoyi/releases)。
+
 ## 功能
 
 - **题库**：病理学、病理生理学等科目按章节组织，支持单选 / 多选 / 判断 / 名词解释等题型筛选；题库走异步加载，首屏不受体积拖累
