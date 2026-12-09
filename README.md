@@ -43,9 +43,12 @@ npm run preview    # 预览 dist/
 ```bash
 npm run build
 npx cap sync android
-cd android && ./gradlew assembleDebug
+cd android
+.\gradlew.bat assembleDebug     # macOS / Linux 用 ./gradlew assembleDebug
 # 产物：android/app/build/outputs/apk/debug/app-debug.apk
 ```
+
+需要 JDK 17，`JAVA_HOME` 指向它。工程用的是 Gradle 8.2.1，最高只支持到 JDK 19，换 JDK 21 会直接构建失败。
 
 发版要同时改两个地方：`package.json` 的 `version`、`android/app/build.gradle` 的 `versionName` / `versionCode`。
 
