@@ -22,7 +22,7 @@ export const APP_VERSION: string =
  * 线上版本描述文件的地址（GitHub Raw 上的 version.json）。
  * public/version.json 提交到 main 分支后，这个 Raw 链接实时生效。
  */
-export const UPDATE_CHECK_URL = 'https://raw.githubusercontent.com/Guan-xiaoer/xiaoyi-xiaoyi/main/version.json';
+export const UPDATE_CHECK_URL = 'https://raw.githubusercontent.com/Guan-xiaoer/xiaoyi-xiaoyi/main/public/version.json';
 
 /** 每日节流：同一天只在启动时自动检查一次 */
 const CHECK_STAMP_KEY = 'medpet:update-checked-date';
