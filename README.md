@@ -5,7 +5,7 @@
 
 ## 下载
 
-- Android：[medpet-v1.7.0-debug.apk](https://github.com/Guan-xiaoer/xiaoyi-xiaoyi/releases/download/v1.7.0/medpet-v1.7.0-debug.apk)（14.8 MB，Android 7.0+，debug 签名）
+- Android：[medpet-v1.7.1-debug.apk](https://github.com/Guan-xiaoer/xiaoyi-xiaoyi/releases/download/v1.7.1/medpet-v1.7.1-debug.apk)（37 MB，Android 7.0+，debug 签名）
 - Windows：[MedPet-Windows-0.1.0.exe](https://github.com/Guan-xiaoer/xiaoyi-xiaoyi/releases/download/v1.7.0/MedPet-Windows-0.1.0.exe)（72.5 MB，免安装）
 
 历史版本与更新说明见 [Releases](https://github.com/Guan-xiaoer/xiaoyi-xiaoyi/releases)。
