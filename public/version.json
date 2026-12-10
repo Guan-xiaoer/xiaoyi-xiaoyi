@@ -1,5 +1,5 @@
 {
   "version": "1.7.1",
-  "updateUrl": "https://github.com/Guan-xiaoer/xiaoyi-xiaoyi/releases/download/v1.7.0/medpet-v1.7.0-debug.apk",
-  "releaseNotes": "1. 修复了检查更新报错的问题\n2. 测试自动更新功能"
+  "updateUrl": "https://github.com/Guan-xiaoer/xiaoyi-xiaoyi/releases/download/v1.7.1/medpet-v1.7.1-debug.apk",
+  "releaseNotes": "1. 修复了检查更新报错的问题\n2. 207 张知识卡片全部更换为高清新版卡面\n3. 测试自动更新功能"
 }
