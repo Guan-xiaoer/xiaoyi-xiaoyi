@@ -95,6 +95,26 @@ function buildBank(raw: Question[]): QuestionBank {
     meta.total = byChapter.get(meta.chapterId)?.length ?? 0;
   }
 
+  // 章节目录按「科目首次出现顺序 + 章号」排序：
+  // 题库重排/补录后，章节目录不会随数据顺序跳动。
+  const subjectOrder = new Map<string, number>();
+  for (const meta of chapters) {
+    if (!subjectOrder.has(meta.subject)) subjectOrder.set(meta.subject, subjectOrder.size);
+  }
+  const chapterNo = (name: string): number => {
+    const m = /第\s*(\d+)\s*章/.exec(name);
+    return m ? Number(m[1]) : Number.MAX_SAFE_INTEGER;
+  };
+  chapters.sort((a, b) => {
+    const sa = subjectOrder.get(a.subject) ?? 0;
+    const sb = subjectOrder.get(b.subject) ?? 0;
+    if (sa !== sb) return sa - sb;
+    const na = chapterNo(a.chapter);
+    const nb = chapterNo(b.chapter);
+    if (na !== nb) return na - nb;
+    return a.chapter.localeCompare(b.chapter, 'zh');
+  });
+
   return { questions, byId, byChapter, chapters };
 }
 

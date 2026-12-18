@@ -1,5 +1,5 @@
 {
-  "version": "1.7.1",
-  "updateUrl": "https://github.com/Guan-xiaoer/xiaoyi-xiaoyi/releases/download/v1.7.1/medpet-v1.7.1-debug.apk",
-  "releaseNotes": "1. 修复了检查更新报错的问题\n2. 207 张知识卡片全部更换为高清新版卡面\n3. 测试自动更新功能"
+  "version": "1.7.2",
+  "updateUrl": "https://github.com/Guan-xiaoer/xiaoyi-xiaoyi/releases/download/v1.7.2/medpet-v1.7.2-debug.apk",
+  "releaseNotes": "1. 药理学题库章节重排：851 道题的章节归属按知识内容重新归类\n2. 第1章 总论与药动学由 636 题精简为 259 题，不再混入其他章节题目\n3. 章节目录改为按科目+章号排序，不再乱跳"
 }
